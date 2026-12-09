@@ -1,0 +1,16 @@
+[p7] base set built in 20s, |X| = 839
+NO REPRESENTATION: N = 1 (n = 1)
+NO REPRESENTATION: N = 3 (n = 2)
+NO REPRESENTATION: N = 5 (n = 3)
+NO REPRESENTATION: N = 7 (n = 4)
+NO REPRESENTATION: N = 9 (n = 5)
+NO REPRESENTATION: N = 11 (n = 6)
+NO REPRESENTATION: N = 13 (n = 7)
+NO REPRESENTATION: N = 15 (n = 8)
+NO REPRESENTATION: N = 17 (n = 9)
+NO REPRESENTATION: N = 19 (n = 10)
+NO REPRESENTATION: N = 25 (n = 13)
+NO REPRESENTATION: N = 31 (n = 16)
+NO REPRESENTATION: N = 1983 (n = 992)
+NO REPRESENTATION: N = 1433987797 (n = 716993899)
+[p7] checked odd N up to 3000000000: 14 without representation; hardest represented N = 1673586357 (needed 704 of 839 X-values); 40s

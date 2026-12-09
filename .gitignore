@@ -1,4 +1,7 @@
+# compiled binaries and run markers
 four_kpk
 quartic_practical
-prime_reps/prime_reps
+**/prime_reps/prime_reps
+sparse_sums
 ALL_DONE
+DONE_*
