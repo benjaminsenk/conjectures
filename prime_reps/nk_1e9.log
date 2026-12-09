@@ -1,0 +1,1 @@
+A185636 (n+k, n+k^2): checked n in [2, 1000000000]: 0 counterexamples; largest minimal witness k = 10050 at n = 529902161; 8909s

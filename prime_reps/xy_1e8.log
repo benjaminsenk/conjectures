@@ -1,0 +1,1 @@
+A232174 (x+ny, x^2+ny^2): checked n in [2, 100000000]: 0 counterexamples; largest minimal witness y = 7343 at n = 64098326; 1449s

@@ -1,0 +1,3 @@
+|M ∩ [0,sqrt N]| = 22213, |T| = 115
+bitset built
+checked n in [0, 10000000000]: 0 counterexamples; hardest n = 6559924623 (5983 tries); 520s
