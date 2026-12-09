@@ -1,0 +1,14 @@
+[hexprime] dense part built in 60s; |T| = 19183
+a(n) = 1: n = 1
+a(n) = 1: n = 2
+a(n) = 1: n = 3
+a(n) = 1: n = 8
+a(n) = 1: n = 9
+a(n) = 1: n = 23
+a(n) = 1: n = 30
+a(n) = 1: n = 44
+a(n) = 1: n = 48
+a(n) = 1: n = 198
+a(n) = 1: n = 219
+a(n) = 1: n = 1344
+[hexprime] checked n in [1, 5000000000]: 0 with a(n) = 0, 12 with a(n) = 1; 37s

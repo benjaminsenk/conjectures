@@ -1,0 +1,17 @@
+[seven] dense part built in 18s; |T| = 6341
+a(n) = 1: n = 0
+a(n) = 1: n = 47
+a(n) = 1: n = 61
+a(n) = 1: n = 62
+a(n) = 1: n = 112
+a(n) = 1: n = 175
+a(n) = 1: n = 448
+a(n) = 1: n = 573
+a(n) = 1: n = 714
+a(n) = 1: n = 1073
+a(n) = 1: n = 1175
+a(n) = 1: n = 1839
+a(n) = 1: n = 2167
+a(n) = 1: n = 8043
+a(n) = 1: n = 13844
+[seven] checked n in [0, 5000000000]: 0 with a(n) = 0, 15 with a(n) = 1; 121s

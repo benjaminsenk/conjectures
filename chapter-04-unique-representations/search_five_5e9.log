@@ -1,0 +1,16 @@
+[five] dense part built in 66s; |T| = 63245
+a(n) = 1: n = 0
+a(n) = 0: n = 1
+a(n) = 1: n = 2
+a(n) = 1: n = 3
+a(n) = 1: n = 5
+a(n) = 1: n = 7
+a(n) = 1: n = 14
+a(n) = 1: n = 16
+a(n) = 1: n = 19
+a(n) = 1: n = 37
+a(n) = 1: n = 43
+a(n) = 1: n = 58
+a(n) = 1: n = 61
+a(n) = 1: n = 79
+[five] checked n in [0, 5000000000]: 1 with a(n) = 0, 13 with a(n) = 1; 36s

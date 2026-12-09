@@ -1,0 +1,5 @@
+[sqpent] dense part built in 36s; |T| = 115470
+a(n) = 1: n = 1
+a(n) = 1: n = 49
+a(n) = 1: n = 608
+[sqpent] checked n in [1, 5000000000]: 0 with a(n) = 0, 3 with a(n) = 1; 73s
