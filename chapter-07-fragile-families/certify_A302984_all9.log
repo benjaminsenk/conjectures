@@ -1,0 +1,10 @@
+4375339279 NO REPRESENTATION (checked all 955 values of 2^z+5*2^w, 41923395 (s,y) pairs)
+6285378879 NO REPRESENTATION (checked all 990 values of 2^z+5*2^w, 52313811 (s,y) pairs)
+8525602079 NO REPRESENTATION (checked all 993 values of 2^z+5*2^w, 62199494 (s,y) pairs)
+9731038079 NO REPRESENTATION (checked all 1022 values of 2^z+5*2^w, 67515470 (s,y) pairs)
+13523100479 NO REPRESENTATION (checked all 1055 values of 2^z+5*2^w, 82317142 (s,y) pairs)
+24920030079 NO REPRESENTATION (checked all 1120 values of 2^z+5*2^w, 118169764 (s,y) pairs)
+29312698479 NO REPRESENTATION (checked all 1122 values of 2^z+5*2^w, 129670544 (s,y) pairs)
+30034054079 NO REPRESENTATION (checked all 1122 values of 2^z+5*2^w, 131446323 (s,y) pairs)
+32269674879 NO REPRESENTATION (checked all 1123 values of 2^z+5*2^w, 136816748 (s,y) pairs)
+12558941213 HAS a representation: x=106425, y=24826, 2^z+5*2^w=36

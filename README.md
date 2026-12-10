@@ -12,6 +12,7 @@ README, source code, logs and validation data.
 | [4. "a(n) = 1 only for these n"](chapter-04-unique-representations/) | A377224, A264025, A264010, A270966, A271026, A274007, A271099 | All seven exact a(n) = 0/1 lists confirmed to 5·10⁹ (previous checks 10²–2·10⁶). Near 10⁹ every n has at least 90 representations, so these lists are safe. |
 | [5. A157237 to 10¹²](chapter-05-a157237-to-1e12/) | A157237 (and its disproved twin A157225 as a control) | A157237 holds for every odd N ≤ 10¹². The control independently reproduces the known A157225 counterexamples up to 10¹¹ (Adamczewski; Moshe), with divisor certificates. |
 | [6. Squarefree shifts, mined from outside the benchmark](chapter-06-squarefree-shifts/) | A304689, A304945, A304943, A304720/A304721 | All hold to 4·10¹⁰ with exactly Sun's exception lists. Also includes tools that mine all 1,423 Sun conjectures from the OEIS data and a list of 115 slow-growth targets outside the benchmark. |
+| [7. Fragile families: **two conjectures disproved**](chapter-07-fragile-families/) | A302982, A302984 (+ A302983, A303601, A303428, A303363, A303233, A351617 family; controls A303338, A303637) | **A302982 is false** (smallest counterexample 558,556,427; 200 below 4·10¹⁰). **A302984 is false** (smallest 4,375,339,279; 9 below 4·10¹⁰). Both confirmed by an independent Python check. The other eight hold. |
 
 ## How each search works
 
