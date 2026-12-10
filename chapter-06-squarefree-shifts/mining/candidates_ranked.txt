@@ -1,0 +1,71 @@
+660 candidates (open a(n)>0 conjectures outside the 492)
+A228885 mean_tail=-20883701826.1 bound=        0 | Determinant of the n X n matrix with (i,j)-entry equal to 1 or 0 according as i + j is coprime to n or not.
+A236192 mean_tail=  0.0 bound=        0 | a(n) = |{0 < k < n: p = phi(k) + phi(n-k)/4 + 1, prime(p)^2 + (2*p)^2 and p^2 + (2*prime(p))^2 are all prime}|, where phi(.) is Euler's totient functi
+A236480 mean_tail=  0.0 bound=  7.5e+04 | a(n) = |{0 < k < n-2: p = 2*phi(k) + phi(n-k)/2 + 1, prime(p) + 2 and prime(prime(p)) + 2 are all prime}|, where phi(.) is Euler's totient function.
+A236470 mean_tail=  0.1 bound=    5e+04 | a(n) = |{0 < k < n: p = prime(k) + phi(n-k), p + 2 and prime(p) + 2 are all prime}|, where phi(.) is Euler's totient function.
+A236508 mean_tail=  0.1 bound=  5.2e+04 | a(n) = |{0 < k < n-2: p = 2*phi(k) + phi(n-k)/2 - 1, p + 2, p + 6 and prime(p) + 6 are all prime}|, where phi(.) is Euler's totient function.
+A235358 mean_tail=  0.5 bound=    1e+05 | a(n) = |{0 < k < n: g(n,k) - 1, g(n,k) + 1 and q(g(n,k)) - 1 are all prime with g(n,k) = phi(k) + phi(n-k)/8}|, where phi(.) is Euler's totient functi
+A389517 mean_tail=  0.6 bound=  2.5e+05 | Number of ways to write 2*n as an unordered sum of four primes with square indices.
+A389525 mean_tail=  0.6 bound=  2.5e+05 | Number of ways to write 2*n + 1 as prime(i^2) + prime(j^2) + prime(k^2) + 2*prime(m^2) with i >= j >= k >= m >= 1.
+A306383 mean_tail=  0.6 bound=    2e+06 | Number of ways to write n as x*(2x+1) + y*(2y+1) + z*(2z+1), where x,y,z are nonnegative integers with x <= y <= z.
+A258139 mean_tail=  0.8 bound=    1e+09 | Number of ways to write n as p^2 + q with p and q both prime.
+A387991 mean_tail=  0.8 bound=    2e+05 | Number of ways to write n as i*prime(i) + j*prime(j) + k*prime(k) + m*prime(m) with 1 <= i <= j <= k <= m.
+A236472 mean_tail=  0.9 bound=    8e+04 | a(n) = |{0 < k < n: p = prime(k) + phi(n-k), prime(p) + 2 and prime(p) + 6 are all prime}|, where phi(.) is Euler's totient function.
+A219558 mean_tail=  1.0 bound=        0 | Number of odd prime pairs {p,q} (p>q) such that p+(1+(n mod 2))q=n and ((p-1-(n mod 2))/q)=((q+1)/p)=1 where (-) denotes the Legendre symbol.
+A236419 mean_tail=  1.1 bound=    3e+04 | a(n) = |{0 < k < n: r = phi(k) + phi(n-k)/6 + 1 and p(r) + q(r) are both prime}|, where phi(.) is Euler's totient function, p(.) is the partition func
+A236074 mean_tail=  1.1 bound=        0 | a(n) = |{0 < k < n: p = phi(k) + phi(n-k)/6 + 1, prime(2*p) - 2*prime(p) and prime(p) - 2*prime((p-1)/2) are all prime}|, where phi(.) is Euler's toti
+A219157 mean_tail=  1.4 bound=        0 | Number of prime pairs {p,q} with p>q and p-2,q+2 also prime such that p+(1+mod(-n,6))q=n if n is not congruent to 2 mod 6, and p-q=n and q<n/2 if n=2 
+A218867 mean_tail=  1.6 bound=        0 | Number of prime pairs {p,q} with p>q and {p-4,q+4} also prime such that p+(1+(n mod 6))q=n if n is not congruent to 4 (mod 6), and p-q=n and q<n/2 if 
+A242444 mean_tail=  1.6 bound=        0 | Number of squares k^2 < n with k^2*p == 1 (mod n) for some prime p < n.
+A387790 mean_tail=  1.6 bound=    3e+05 | Number of ways to write n as S(i) + S(j) + 2*S(k), where i,j,k are positive integers with i >= j, and S(k) is the sum of the first k primes.
+A236573 mean_tail=  1.8 bound=        0 | Number of ordered ways to write n = k + m (k > 0, m > 0) such that p = 2*k + phi(m) - 1, prime(p + 2) + 2 and 2*n - p are all prime, where phi(.) is E
+A257109 mean_tail=  1.8 bound=        0 | Number of ways to write n = 3*x^2 + y^2 + z^2, where x,y,z are nonnegative integers with gcd(3,x) = 1 and y <= z.
+A280444 mean_tail=  1.8 bound=        0 | Least positive integer m such that n - p(m) = x*(3x-1)/2 + y*(3y+1)/2 for some nonnegative integers x and y, or 0 if no such m exists, where p(.) is t
+A236417 mean_tail=  1.9 bound=  3.6e+04 | a(n) = |{0 < k < n: p = phi(k)/2 + phi(n-k)/12 + 1 and A047967(p) are both prime}|.
+A219052 mean_tail=  1.9 bound=    1e+08 | Number of ways to write n = p + q(3 - (-1)^n)/2 with q <= n/2 and p, q, p^2 + q^2 - 1 all prime.
+A235330 mean_tail=  2.0 bound=        0 | Number of ways to write 2*n = p + q with p, q, prime(p) - p + 1 and prime(q) + q + 1 all prime.
+A219185 mean_tail=  2.0 bound=    5e+07 | Number of prime pairs {p,q} (p>q) with 3(p-q)-1 and 3(p-q)+1 both prime such that p+(1+(n mod 2))q=n.
+A236460 mean_tail=  2.1 bound=        0 | Number of ordered ways to write n = k + m with k > 0 and m > 0 such that p = phi(k) + phi(m)/2 - 1, prime(p) + 4 and prime(p) + 6 are all prime, where
+A220419 mean_tail=  2.1 bound=    2e+07 | Number of ways to write n=x+y (x>0, y>0) with 2x+1, 2y-1 and x^3+2y^3 all prime.
+A236456 mean_tail=  2.2 bound=        0 | Number of ordered ways to write n = k + m with k > 0 and m > 0 such that p = phi(k) + phi(n-k)/4 - 1, q = p + 2 and r = prime(q) + 2 are all prime, wh
+A220091 mean_tail=  2.3 bound=    1e+07 | Number of ways to write n=p+q+(n mod 2)q with p>q and p, q, 6q-1, 6q+1 all prime.
+A236256 mean_tail=  2.4 bound=  5.1e+04 | a(n) = |{0 < k < n: m = phi(k) + phi(n-k)/4 is an integer with C(2*m, m) - prime(m) prime}|, where C(2*m, m) = (2*m)!/(m!)^2.
+A304720 mean_tail=  2.5 bound=    2e+10 | Number of nonnegative integers k such that n - (4^k - k) is positive and squarefree.
+A208249 mean_tail=  2.5 bound=        0 | Number of primes p with n < p < 2n, such that p-1 and p+1 are both practical.
+A235343 mean_tail=  2.5 bound=    1e+05 | a(n) = |{0 < k < n: f(n,k) - 1, f(n,k) + 1 and q(f(n,k)) + 1 are all prime with f(n,k) = phi(k) + phi(n-k)/4}|, where phi(.) is Euler's totient functi
+A234470 mean_tail=  2.6 bound=        0 | Number of ways to write n = k + m with k > 0 and m > 2 such that p(k + phi(m)/2) is prime, where p(.) is the partition function (A000041) and phi(.) i
+A275675 mean_tail=  2.6 bound=        0 | Number of ordered ways to write n as 4^k*(1+x^2+y^2)+5*z^2, where k,x,y,z are nonnegative integers with x <= y.
+A275656 mean_tail=  2.7 bound=        0 | Number of ordered ways to write n as 4^k*(1+x^2+y^2)+z^2, where k,x,y,z are nonnegative integers with x <= y <= z.
+A232442 mean_tail=  2.7 bound=    1e+05 | a(n) = |{0 < k < n: m*prime(m) - 1 and m*prime(m) + 1 are both prime with m = sigma(k) + phi(n-k)}|, where sigma(k) is the sum of all positive divisor
+A273134 mean_tail=  2.8 bound=        0 | Number of ordered ways to write n as x^2 + y^2 + z^2 + w^2 with (x+8*y+8*z+15*w)^2+(6*(x+y+z+w))^2 a square, where x,y,z,w are nonnegative integers wi
+A218797 mean_tail=  2.8 bound=    5e+05 | Number of ways to write 2n - 1 as p + q + r with p <= q <= r and p, q, r, p^2 + q^2 + r^2 all prime.
+A187785 mean_tail=  2.8 bound=    2e+08 | Number of ways to write n=x+y (x,y>=0) with {6x-1,6x+1} a twin prime pair and y a triangular number.
+A218754 mean_tail=  2.8 bound=    1e+09 | Number of ways to write n=p+q(3+(-1)^n)/2 with q<=n/2 and p, q, p^2+3pq+q^2 all prime.
+A237453 mean_tail=  2.8 bound=        0 | Number of primes p < n with p*n + pi(p) prime, where pi(.) is given by A000720.
+A236548 mean_tail=  2.9 bound=        0 | Number of ways to write n = k^2 + m with k > 0 and m > 0 such that phi(k^2) + prime(m) is prime, where phi(.) is Euler's totient function.
+A262750 mean_tail=  2.9 bound=        0 | Least positive integer z such that n - phi(z^2) = x^2 + y^2 for some integers x and y with x*y*z even and phi(k^2) < n for all 0 < k < z, or 0 if no s
+A270928 mean_tail=  2.9 bound=        0 | Number of ways to write n = x*(x-1)/2 + y*(y-1)/2 + z*(z-1)/2, where 0 < x <= y <= z, and one of x, y, z is prime.
+A271106 mean_tail=  2.9 bound=        0 | Number of ordered ways to write n as x^6 + 3*y^3 + z^3 + w*(w+1)/2, where x and y are nonnegative integers, and z and w are positive integers.
+A237291 mean_tail=  3.0 bound=        0 | Number of ways to write 2*n - 1 = p + q + r (p <= q <= r) with p, q, r, pi(p), pi(q), pi(r) all prime, where pi(x) denotes the number of primes not ex
+A237840 mean_tail=  3.0 bound=        0 | a(n) = |{0 < k <= n: the number of twin prime pairs not exceeding k*n is a square}|.
+A237768 mean_tail=  3.0 bound=        0 | Number of primes p < n with pi(n-p) a Sophie Germain prime, where pi(.) is given by A000720.
+A257474 mean_tail=  3.0 bound=    1e+07 | Number of unordered ways to write n = a + b, where a and b are distinct elements of the set {floor(x/3): 3*x-1 and 3*x+1 are twin prime}, one of a and
+A256171 mean_tail=  3.0 bound=        0 | Number of ways to write n as the sum of three unordered generalized heptagonal numbers.
+A237721 mean_tail=  3.0 bound=    1e+06 | Number of primes p <= n with floor( sqrt(n-p) ) a square.
+A271076 mean_tail=  3.0 bound=    1e+11 | Number of ordered ways to write n as u^5 + v^4 + x^3 + 2*y^3 + 3*z^3, where u, v , x, y and z are nonnegative integers with v > 0.
+A219782 mean_tail=  3.1 bound=        0 | Number of ways to write n=x+y (0<x<=y) with n^2-xy and n^2+xy both prime.
+A276711 mean_tail=  3.1 bound=    1e+10 | Number of primes p <= n such that n - p is a perfect power (including 0 and 1).
+A236619 mean_tail=  3.1 bound=    1e+05 | a(n) = |{0 < k < n: prime(m)^3 + 2*m^3 and m^3 + 2*prime(m)^3 are both prime with m = 3*phi(k) + phi(n-k) - 1}|, where phi(.) is Euler's totient funct
+A219923 mean_tail=  3.1 bound=    1e+08 | Number of ways to write n=x+y (x>0, y>0) with x-1, x+1 and 2*x*y+1 all prime.
+A352503 mean_tail=  3.2 bound=    1e+06 | Number of ways to write n as w^3 + 2*x^3 + 4*y^3 + 5*z^3 + t^6, where w is a positive integer, and x,y,z,t are nonnegative integers.
+A234567 mean_tail=  3.2 bound=        0 | Number of ways to write n = k + m with k > 0 and m > 0 such that p = phi(k) + phi(m)/2 + 1 and P(p-1) are both prime, where phi(.) is Euler's totient 
+A237838 mean_tail=  3.2 bound=        0 | a(n) = |{0 < k <= n: the number of Sophie Germain primes among 1, ..., k*n is a Sophie Germain prime}|.
+A379654 mean_tail=  3.2 bound=    1e+08 | Least positive integer k <= n such that |tau(k)|*n + 1 is prime, or 0 if such k does not exist, where the tau function is given by A000594.
+A271325 mean_tail=  3.2 bound=    1e+11 | Number of ordered ways to write n as x^3 + y^2 + z*(3z+1), where x, y and z are integers with x positive and y nonnegative.
+A236138 mean_tail=  3.3 bound=        0 | a(n) = |{0 < k < n: p = phi(k) + phi(n-k)/3 - 1, prime(p-1) - (p-1) and prime(p-1) - 2*prime((p-1)/2) are all prime}|, where phi(.) is Euler's totient
+A262311 mean_tail=  3.3 bound=    1e+06 | Number of ordered ways to write n = x^2 + y^2 + phi(z^2) (0 <= x <= y and z > 0) with y or z prime, where phi(.) is Euler's totient function given by 
+A230493 mean_tail=  3.3 bound=    1e+09 | Number of ways to write n = (2-(n mod 2))*p + q + r with p <= q <= r such that p, q, r, 2*p^2 - 1, 2*q^2 - 1, 2*r^2 - 1 are all prime.
+A220272 mean_tail=  3.3 bound=    3e+09 | Number of ways to write n=x^2+y (x>0, y>0) with 2*x*y-1 prime.
+A237815 mean_tail=  3.4 bound=        0 | Number of primes p < n such that the number of Sophie Germain primes among 1, ..., n-p is a Sophie Germain prime.
+A242879 mean_tail=  3.4 bound=        0 | Least positive integer k < n such that k*p == 1 (mod prime(k)) for some prime p < prime(k) and (n-k)*q == 1 (mod prime(n-k)) for some prime q < prime(
+A304943 mean_tail=  3.4 bound=        0 | Number of ways to write n as the sum of a positive tribonacci number (A000073) and a positive odd squarefree number.

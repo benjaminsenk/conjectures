@@ -11,6 +11,7 @@ README, source code, logs and validation data.
 | [3. Growing exception lists and runaway witnesses](chapter-03-growing-exception-lists/) | A352286, A231577, A275471, A308934 (2 parts) | No counterexamples; verified to 10⁶–4·10¹⁰ (previous bounds 10⁴–2·10⁹). A231577 needs witness primes of up to ~6,000 digits, and no covering exists for n ≤ 10⁹. |
 | [4. "a(n) = 1 only for these n"](chapter-04-unique-representations/) | A377224, A264025, A264010, A270966, A271026, A274007, A271099 | All seven exact a(n) = 0/1 lists confirmed to 5·10⁹ (previous checks 10²–2·10⁶). Near 10⁹ every n has at least 90 representations, so these lists are safe. |
 | [5. A157237 to 10¹²](chapter-05-a157237-to-1e12/) | A157237 (and its disproved twin A157225 as a control) | A157237 holds for every odd N ≤ 10¹². The control independently reproduces the known A157225 counterexamples up to 10¹¹ (Adamczewski; Moshe), with divisor certificates. |
+| [6. Squarefree shifts, mined from outside the benchmark](chapter-06-squarefree-shifts/) | A304689, A304945, A304943, A304720/A304721 | All hold to 4·10¹⁰ with exactly Sun's exception lists. Also includes tools that mine all 1,423 Sun conjectures from the OEIS data and a list of 115 slow-growth targets outside the benchmark. |
 
 ## How each search works
 
