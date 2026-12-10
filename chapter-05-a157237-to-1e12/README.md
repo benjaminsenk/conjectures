@@ -26,13 +26,18 @@ a usable residue mod 6. About 1.4·10⁸ Miller–Rabin tests were needed for va
 ## Control: the disproved twin A157225
 
 Running the same program on A157225 to N ≤ 10¹¹ (`control_A157225_1e11.log`, 583 s) finds Sun's
-original exceptions, the known counterexample, and **two further counterexamples**:
+original exceptions and exactly three counterexamples:
 
 | N (odd) | n = (N+1)/2 | status |
 |---|---|---|
 | 1,433,987,797 | 716,993,899 | known (Adamczewski 2026) |
-| **45,483,661,477** | **22,741,830,739** | **not found in the OEIS entry or a web search (Dec 2026)** |
-| **85,305,551,767** | **42,652,775,884** | **not found in the OEIS entry or a web search (Dec 2026)** |
+| 45,483,661,477 | 22,741,830,739 | known (Yotam Moshe, OEIS comment Nov 26 2026) |
+| 85,305,551,767 | 42,652,775,884 | known (Yotam Moshe, OEIS comment Nov 26 2026) |
+
+**Correction (Dec 10 2026):** an earlier version of this README called the last two "not found in the OEIS
+entry". That check used a cached copy of the entry from before Nov 26. Both are already in A157225: Yotam Moshe
+listed them along with two more below 10¹³, and Jan Jarosz extended the search to 10¹⁴. This search independently
+confirms Moshe's list up to 10¹¹, finding the same values and no others.
 
 These are the only odd N ≤ 10¹¹ beyond Sun's list with no representation as p + 2^x + 7·2^y
 (p prime ≡ 5 mod 6, x, y ≥ 1).
@@ -43,8 +48,7 @@ divisor of N − s. The files `certificate_K7_N*.txt` list every s, so anyone ca
 division. As sanity checks, the script also certifies the known counterexample, correctly finds representations
 for its neighbour N + 2, and certifies A157237's last exception, 119171.
 
-So A157225's counterexamples are not a single fluke. Exceptions keep appearing, at roughly
-1.4·10⁹, 4.5·10¹⁰ and 8.5·10¹⁰. Its twin A157237 has none up to 10¹², which fits the 11·2^y family being a little
+So A157225's counterexamples are not a single fluke. According to the OEIS entry there are 10 below 2n − 1 = 10¹⁴. Its twin A157237 has none up to 10¹², which fits the 11·2^y family being a little
 more "spread out" mod small primes, though a counterexample beyond 10¹² can't be ruled out.
 
 ## Method

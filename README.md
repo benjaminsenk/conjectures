@@ -10,7 +10,7 @@ README, source code, logs and validation data.
 | [2. Sparse sums: relatives of recently disproved conjectures](chapter-02-sparse-sums/) | A303401, A303432 (3 parts), A303543, A157237 | No counterexamples; verified to 10¹⁰–4·10¹⁰ (previous bounds 2·10⁶–10⁹); method validated by rediscovering a known counterexample. |
 | [3. Growing exception lists and runaway witnesses](chapter-03-growing-exception-lists/) | A352286, A231577, A275471, A308934 (2 parts) | No counterexamples; verified to 10⁶–4·10¹⁰ (previous bounds 10⁴–2·10⁹). A231577 needs witness primes of up to ~6,000 digits, and no covering exists for n ≤ 10⁹. |
 | [4. "a(n) = 1 only for these n"](chapter-04-unique-representations/) | A377224, A264025, A264010, A270966, A271026, A274007, A271099 | All seven exact a(n) = 0/1 lists confirmed to 5·10⁹ (previous checks 10²–2·10⁶). Near 10⁹ every n has at least 90 representations, so these lists are safe. |
-| [5. A157237 to 10¹²](chapter-05-a157237-to-1e12/) | A157237 (and its disproved twin A157225 as a control) | A157237 holds for every odd N ≤ 10¹². The control found **two further counterexamples to A157225** (n = 22,741,830,739 and 42,652,775,884), each with a divisor certificate. |
+| [5. A157237 to 10¹²](chapter-05-a157237-to-1e12/) | A157237 (and its disproved twin A157225 as a control) | A157237 holds for every odd N ≤ 10¹². The control independently reproduces the known A157225 counterexamples up to 10¹¹ (Adamczewski; Moshe), with divisor certificates. |
 
 ## How each search works
 
