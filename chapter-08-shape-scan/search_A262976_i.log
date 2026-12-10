@@ -1,0 +1,4 @@
+pi(z^2) <= L for z = 1..311466 (pi(311466^2) = 3999975637), 746s
+pi(z^2), z = 1..12: 0 2 4 6 9 11 15 18 22 25 30 34
+[pi1] B built in 1028s; |X| = 32
+[pi1] n in [1, 4000000000] (targets up to 4000000000): 0 without representation; hardest n = 1430 (needed 6 of 32 X-values); 5s

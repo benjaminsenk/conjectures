@@ -1,0 +1,4 @@
+[phi] B built in 653s; |X| = 34
+NO REPRESENTATION: n = 4570188846 (m = 4570188846)
+NO REPRESENTATION: n = 17923456860 (m = 17923456860)
+[phi] n in [4, 20000000000] (targets up to 20000000000): 2 without representation; hardest n = 4664175606 (needed 32 of 34 X-values); 88s

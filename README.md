@@ -13,6 +13,7 @@ README, source code, logs and validation data.
 | [5. A157237 to 10¹²](chapter-05-a157237-to-1e12/) | A157237 (and its disproved twin A157225 as a control) | A157237 holds for every odd N ≤ 10¹². The control independently reproduces the known A157225 counterexamples up to 10¹¹ (Adamczewski; Moshe), with divisor certificates. |
 | [6. Squarefree shifts, mined from outside the benchmark](chapter-06-squarefree-shifts/) | A304689, A304945, A304943, A304720/A304721 | All hold to 4·10¹⁰ with exactly Sun's exception lists. Also includes tools that mine all 1,423 Sun conjectures from the OEIS data and a list of 115 slow-growth targets outside the benchmark. |
 | [7. Fragile families: **two conjectures disproved**](chapter-07-fragile-families/) | A302982, A302984 (+ A302983, A303601, A303428, A303363, A303233, A351617 family; controls A303338, A303637) | **A302982 is false** (smallest counterexample 558,556,427; 200 below 4·10¹⁰). **A302984 is false** (smallest 4,375,339,279; 9 below 4·10¹⁰). Both confirmed by an independent Python check. The other eight hold. |
+| [8. Scanning for the failing shape: **a third conjecture disproved**](chapter-08-shape-scan/) | A262985 (+ A262976 i/ii, A308661 C1/C2, A282426 i–iii, A275675, A275676) | **A262985 is false**: 4,570,188,846 and 17,923,456,860 are not 2^x + φ(y²) + z(z+1)/2 (the only ones ≤ 2·10¹⁰), confirmed by an independent check. The other nine hold. |
 
 ## How each search works
 
