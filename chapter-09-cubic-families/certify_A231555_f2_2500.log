@@ -1,0 +1,3 @@
+f2 2500 NOT representable: all candidates composite (2398 by divisor < 10^4, 101 by Fermat witness)
+f2 2499 IS representable (y = 13 gives a (probable) prime)
+f2 2501 IS representable (y = 6 gives a (probable) prime)

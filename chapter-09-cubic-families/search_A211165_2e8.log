@@ -1,0 +1,3 @@
+sieves done in 9s: |P| = 166790, |Q| = 813371
+sumset built, 295s
+[A211165] n in [6, 200000000]: 0 not representable; hardest n = 783 (needed 13 of 41 Fibonacci numbers); 296s
