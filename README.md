@@ -18,7 +18,13 @@ README, source code, logs and validation data.
 | [10. Sums of two prime counts: **three more disproofs**](chapter-10-prime-counting-pairs/) | A263020, A263107, A263100 (iii) (+ A263100 (ii), A262980) | **A263020 fails at n = 2,933,100, A263107 at n = 4,451,211, and A263100 (iii) at n = 4,758,912**, all confirmed by an independent re-implementation. Their a(n) = 1 lists are also incomplete (91 and 102 values instead of 28 and 21). A263100 (ii) holds to 10⁹ and A262980 to 10¹¹. |
 | [11. Partition numbers as the sparse part](chapter-11-partition-numbers/) | A280472, A280455 (×2), A280386, A229835 (×2), A202650 | All seven hold: four to 4·10¹⁰ (previously 10⁹ or no bound), A229835 (i)/(ii) to 10¹¹ (previously 2·10⁸), A202650 to 10¹⁰ (previously 2·10⁷). |
 
-## How each search works
+## Graph theory
+
+| Chapter | Conjectures | Result |
+|---|---|---|
+| [1. Graffiti.pc Conjecture 402: **disproved**](graph-theory/chapter-01-wowii-402/) | Written on the Wall II 402 (+ 25 other open WOWII conjectures, 4 TxGraffiti conjectures) | **WOWII 402 is false**: γ₂ ≤ 2(isolates(G[A_δ]) + \|{v : \|N(v)∩A_Δ\| = 1}\| + γ_t) fails on 11-vertex graphs (minimum order; 215 examples found), and an infinite family on 4t+5 vertices has γ₂ = t+3 against a bound of 4. The other 25 open WOWII conjectures hold on all connected graphs with ≤ 10 vertices. |
+
+## How each number-theory search works
 
 1. Pick a conjecture whose published verification bound is small.
 2. Reimplement the OEIS definition, reproduce the published terms exactly, and only then search.
