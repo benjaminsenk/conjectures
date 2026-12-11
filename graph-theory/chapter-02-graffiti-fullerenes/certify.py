@@ -1,5 +1,5 @@
 """Independent certification of counterexamples to Graffiti's fullerene conjectures
-849, 855 and 858 (S. Fajtlowicz, Written on the Wall, July 2004 version).
+848, 849, 855, 858 and 859 (S. Fajtlowicz, Written on the Wall, July 2004 version).
 
 For each graph in counterexamples.txt this script
   * checks that it is a fullerene: connected, cubic, planar, every face a pentagon or hexagon;
@@ -88,6 +88,14 @@ def main():
             rhs = n - 3 + min(h_odd.values())
             bad = centers > rhs
             msg = f"centers = {centers} > n - 3 + min h_odd = {n} - 3 + {min(h_odd.values())} = {rhs}"
+        elif conj == "848":
+            mean_e = Fraction(sum(even.values()), n)
+            bad = nneg > mean_e
+            msg = f"negative eigenvalues = {nneg} > mean e(v) = {mean_e} = {float(mean_e):.4f}"
+        elif conj == "859":
+            rad = min(ecc.values()); hmin = min(h.values())
+            bad = hmin > 2 * rad
+            msg = f"min h = {hmin} > 2 * radius = 2 * {rad} = {2 * rad}"
         elif conj in ("849", "849b"):
             hm = max(h.values()); vs = [v for v in G if h[v] == hm]
             evens = [even[v] for v in vs]

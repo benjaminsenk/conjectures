@@ -5,4 +5,10 @@ C54 [849b] inertia (+,-,0) = (28,26,0): negative eigenvalues = 26; vertices maxi
 C60 [855] inertia (+,-,0) = (33,27,0): positive eigenvalues = 33 < 2(max h - min h) = 2(25 - 8) = 34 -> COUNTEREXAMPLE
 C60 [855] inertia (+,-,0) = (32,28,0): positive eigenvalues = 32 < 2(max h - min h) = 2(25 - 8) = 34 -> COUNTEREXAMPLE
 C76 [849] inertia (+,-,0) = (39,37,0): negative eigenvalues = 37; vertices maximizing h (h = 24): 1; even-distance counts there: [36] (every maximizer violates) -> COUNTEREXAMPLE
+C102 [848] inertia (+,-,0) = (51,51,0): negative eigenvalues = 51 > mean e(v) = 866/17 = 50.9412 -> COUNTEREXAMPLE
+C120 [848] inertia (+,-,0) = (60,60,0): negative eigenvalues = 60 > mean e(v) = 3599/60 = 59.9833 -> COUNTEREXAMPLE
+C120 [848] inertia (+,-,0) = (60,60,0): negative eigenvalues = 60 > mean e(v) = 1799/30 = 59.9667 -> COUNTEREXAMPLE
+C120 [848] inertia (+,-,0) = (60,60,0): negative eigenvalues = 60 > mean e(v) = 899/15 = 59.9333 -> COUNTEREXAMPLE
+C120 [848] inertia (+,-,0) = (60,60,0): negative eigenvalues = 60 > mean e(v) = 1197/20 = 59.8500 -> COUNTEREXAMPLE
+C140 [859] inertia (+,-,0) = (73,67,0): min h = 27 > 2 * radius = 2 * 13 = 26 -> COUNTEREXAMPLE
 ALL CERTIFIED

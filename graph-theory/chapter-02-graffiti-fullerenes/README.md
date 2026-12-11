@@ -1,14 +1,22 @@
-# Graph theory, chapter 2: three Graffiti fullerene conjectures are false
+# Graph theory, chapter 2: five Graffiti fullerene conjectures are false
 
-**Result.** Three fullerene conjectures from Siemion Fajtlowicz's *Written on the Wall* (the list of conjectures of his program Graffiti; July 2004 version), **849, 855 and 858**, are false.
+**Result.** Five fullerene conjectures from Siemion Fajtlowicz's *Written on the Wall* (the list of conjectures of his program Graffiti; July 2004 version), **848, 849, 855, 858 and 859**, are false.
 
-The search covered **every fullerene from C20 to C82**, 170,917 isomers generated with buckygen. Each smallest counterexample was certified independently, with exact arithmetic for the eigenvalue counts.
+**Search range:**
+* **every fullerene from C20 to C102**: 1,798,256 isomers;
+* **every IPR isomer** (no two pentagons adjacent) **from C60 to C140**: 578,806 isomers.
 
-| conjecture | statement | smallest counterexample | counterexamples ≤ C82 |
-|---|---|---|---|
-| **858** | number of centers ≤ n − 3 + min_v h_odd(v) | **C50** (one isomer) | 11 |
-| **855** | number of positive eigenvalues ≥ 2·(max_v h(v) − min_v h(v)) | **C54** (two isomers) | 149 |
-| **849** | number of negative eigenvalues ≤ e(v*), where v* maximizes h | **C76** (strict reading) / **C54** (lenient reading) | 2 / 12 |
+All isomers were generated with buckygen. The witnesses below were certified independently, with exact arithmetic for all eigenvalue counts.
+
+| conjecture | statement | smallest counterexample found |
+|---|---|---|
+| **858** | number of centers ≤ n − 3 + min_v h_odd(v) | **C50** (one isomer; the smallest overall) |
+| **855** | number of positive eigenvalues ≥ 2·(max_v h(v) − min_v h(v)) | **C54** (two isomers; the smallest overall) |
+| **849** | number of negative eigenvalues ≤ e(v*), where v* maximizes h | **C76** under the strict reading, **C54** under the lenient reading (the smallest overall) |
+| **848** | number of negative eigenvalues ≤ mean_v e(v) | **C102** (a single IPR isomer; the smallest overall, since all fullerenes ≤ C100 satisfy it) |
+| **859** | min_v h(v) ≤ 2·radius | **C140** (a single IPR isomer; no counterexample among all fullerenes ≤ C102 or IPR isomers ≤ C138) |
+
+Per-size violation counts are in `violation_counts.md`. Those counts use floating-point eigenvalues, and a few graphs per size have eigenvalues within 10⁻⁶ of 0 or −1. The witnesses below, however, are certified exactly.
 
 ## Definitions
 
@@ -16,62 +24,68 @@ These follow Fajtlowicz's text. G is a fullerene with n vertices, and λ denotes
 
 * An edge is **v-horizontal** if its two endpoints are at the same distance from v (WoW 750).
 * **h(v)** is the number of v-horizontal edges.
-* **h_odd(v)** is the number of edges whose endpoints are both at odd distance from v. These are exactly the v-horizontal edges on odd levels (WoW 858).
+* **h_odd(v)** is the number of edges whose endpoints are both at odd distance from v. These are exactly the horizontal edges on odd levels.
 * **e(v)** is the number of vertices at even distance from v, counting v itself.
 * A **center** is a vertex of minimum eccentricity.
 
-## The conjectures and their counterexamples
+## The counterexamples
 
-**858.** "A vertex is a center if it has minimum eccentricity. Let h_o(v) be the number of edges whose endpoints are at the odd distance from v, and h the minimum of h_o. Conjecture: the number of centers of a fullerene is not more than n − 3 + h."
+**858.** *"The number of centers of a fullerene is not more than n − 3 + h"*, where h is the minimum over v of h_odd(v). Fajtlowicz was "surprised that Graffiti made such a weak conjecture".
+* A self-centred **C50** isomer has all **50** vertices as centers.
+* Some vertex has h_odd = 2, so the bound is 50 − 3 + 2 = **49**.
 
-Fajtlowicz added that he "was surprised that Graffiti made such a weak conjecture". It is still false.
-* The C50 isomer `qsP@H?OC?O`?@??_?GGB??G??O??O??G??E???_??A?_?C???C@??A???@_???K????o???@????@?G???_????K?????o????A?????C@????C@????A??????_?????E??????O??????_G?????_G?????O??????B@??????W??????@_??????@@???????o???????D_` (graph6) is self-centred: all **50** vertices are centers.
-* Some vertex has only 2 horizontal edges on odd levels, so the bound is 50 − 3 + 2 = **49**.
-* This is the smallest counterexample. There are 11 up to C82.
+**855.** *"The number of positive eigenvalues of a fullerene is ≥ 2(maximum of horizontal edges − minimum of horizontal edges)."*
+* Two **C54** isomers fail it: 28 < 2·(22 − 7) = 30, and 29 < 2·(22 − 6) = 32.
+* So do two C60 isomers.
+* Counterexamples become more frequent and the gap grows with n, up to 23 at C98.
 
-**855.** "The number of positive eigenvalues of a fullerene is ≥ 2(maximum of horizontal edges − minimum of horizontal edges)."
-* Smallest counterexamples: two isomers of **C54**.
-  * One has 28 positive eigenvalues, while 2·(22 − 7) = 30.
-  * The other has 29, while 2·(22 − 6) = 32.
-* It also fails for two isomers of C60, with 33 < 34 and 32 < 34.
-* Counterexamples become more frequent and the gap grows with n: 149 up to C82, with gaps up to 14 at C80.
+**849.** *"Let v be a vertex maximizing the number of horizontal edges. … the number of negative eigenvalues of G is not more than the number of vertices at even distance from v."*
+* **Strict reading** (it fails for every maximizer): a **C76** isomer with a unique maximizer has e(v) = 36 but **37** negative eigenvalues.
+* **Lenient reading** (it fails for some maximizer): the smallest counterexample is a **C54** isomer.
+* Hundreds of further counterexamples appear among IPR isomers up to C140.
 
-**849.** "Let v be a vertex maximizing the number of horizontal edges. If G is a fullerene then the number of negative eigenvalues of G is not more than the number of vertices at even distance from v."
-* **Strict reading** (it fails for every maximizing v): a C76 isomer has a **unique** maximizer v (h(v) = 24) with e(v) = 36, but **37** negative eigenvalues. A second example occurs at C82.
-* **Lenient reading** (it fails for some maximizing v): the smallest counterexample is a C54 isomer with 26 negative eigenvalues, where one of its six maximizers has e(v) = 25. There are 12 up to C82.
+**848.** *"The number of negative eigenvalues of a fullerene is not more than mean e(v)."*
+* Exactly one of the 341,658 isomers of **C102** fails it. It is an IPR isomer with **51** negative eigenvalues, while the mean of e(v) is **866/17 ≈ 50.94**.
+* Every fullerene up to C100 satisfies 848, so this is the smallest counterexample.
+* Further IPR counterexamples occur at C120 (four isomers), C126, C132 and C138.
 
-All graph6 strings are in `counterexamples.txt`, together with their index in buckygen's output order (`buckygen -d <n>d`).
+**859.** *"If G is a fullerene then the minimum of horizontal edges is not more than 2 × radius."*
+* An IPR isomer of **C140** has radius **13**, but every vertex has at least **27** horizontal edges, more than 2·13 = 26.
+* Larger non-IPR fullerenes (C104–C140) were not searched, so a smaller counterexample may exist there.
+
+All witnesses (graph6, with their index in buckygen's output order) are in `counterexamples.txt`.
 
 ## Verification
 
 | file | purpose |
 |---|---|
-| `screen_fullerenes.py` | The screen. Reads buckygen's planar code, computes eigenvalues (numpy), the complement's eigenvalues, BFS distances, h, h_odd, e, eccentricities and sphere sizes, and evaluates conjectures 841, 846, 848, 849, 851, 852, 853, 855, 856, 858, 859 (and 861 for IPR isomers). |
-| `certify.py` | Independent check (networkx only). It verifies that each graph is a fullerene (connected, cubic, planar, 12 pentagons, the other faces hexagons) and computes the **exact inertia** (+, −, 0) of the adjacency matrix by symmetric Gaussian elimination over ℚ (Sylvester's law of inertia), so the eigenvalue counts involve no rounding. The inertia routine agrees with numpy on 300 random test graphs. Output: `certify_output.txt`. |
-| `violation_counts.md` | Number of violations for each n from C20 to C82. |
-| `dump_graph6.py` | Extracts graphs by index from buckygen output as graph6. |
+| `fscreen.c` | Fast screen in C. Reads buckygen's planar code and computes the eigenvalues (Householder tridiagonalization + QL). The complement's smallest eigenvalue is computed as −1 − λ₂, valid for regular graphs. Also computes BFS distances, h, h_odd, e, eccentricities and spheres. Evaluates conjectures 841, 846, 848, 849, 851, 852, 853, 855, 856, 858, 859 and 861. About 0.7 ms per C82 isomer. |
+| `screen_fullerenes.py` | The original numpy screen (used for C20–C82). It agrees with `fscreen.c` on every size compared. |
+| `certify.py` | Independent check using networkx only. It verifies the fullerene property (connected, cubic, planar, 12 pentagons, the other faces hexagons) and computes the **exact inertia** of the adjacency matrix by symmetric Gaussian elimination over ℚ (Sylvester's law of inertia), so the eigenvalue counts involve no rounding. Output: `certify_output.txt`. |
+| `violation_counts.md` | Violation counts per size: all fullerenes C20–C102 and IPR isomers C60–C140. |
+| `dump_graph6.py` | Extracts graphs by index from buckygen output. |
 
 **The generator.** buckygen (Brinkmann, Goedgebeur, McKay) was compiled from the public mirror github.com/evanberkowitz/buckygen. Its counts reproduce the known isomer numbers exactly:
-* all isomers: C60 = 1,812, C70 = 8,149, C80 = 31,924, C100 = 285,914;
-* IPR isomers: C60 = 1, C70 = 1, C80 = 7, C100 = 450.
+* all isomers: C60 = 1,812, C80 = 31,924, C100 = 285,914, C102 = 341,658;
+* IPR isomers: C60 = 1, C80 = 7, C100 = 450, C120 = 10,774, C140 = 121,354.
 
-Reproduce:
 ```
-buckygen -dq 54d | python3 screen_fullerenes.py 54
+gcc -O3 -o fscreen fscreen.c -lm
+buckygen -dq 102d | ./fscreen 102          # all isomers of C102
+buckygen -dqI 140d | ./fscreen 140 ipr     # IPR isomers of C140
 python3 certify.py
 ```
 
-## The other fullerene conjectures (no counterexample up to C82)
+## The other fullerene conjectures
 
-Conjectures 846, 848, 851 (with "maximum sphere" read as the sphere of radius ecc(v)), 852, 853, 856 and 859 hold for all 170,917 fullerenes up to C82.
-
-* **851.** If "maximum sphere" is read instead as the largest sphere around v, 851 fails already at C30. Graffiti's sample would have caught that, so this reading is surely not the intended one.
-* **841.** It holds up to C82, but it was refuted long ago by P. W. Fowler with a 628-vertex fullerene (see below).
+* **841, 846, 851, 852, 853, 856** hold for all fullerenes up to C102 and all IPR isomers up to C140. For 851, "maximum sphere" is read as the sphere of radius ecc(v); read instead as the largest sphere around v, it fails already at C30, so that reading is surely not the intended one.
+* **841** was already refuted by P. W. Fowler with a 628-vertex fullerene.
+* **861.** *"The sum of positive eigenvalues of an IP isomer is at least 3n/4 + 1.6"* fails, as printed, for **C60 itself**: its sum of positive eigenvalues is half of its π-energy, 93.1616…/2 = 46.5808 < 46.6. Every other IPR isomer up to C140 clears the bound by at least 0.31. Graffiti's sample certainly contained C60, so the printed constant 1.6 is very probably a rounding of a slightly smaller number. This is recorded as an observation rather than a disproof.
 
 ## Novelty
 
-* Fajtlowicz, *On the representation and characterization of fullerene C60* (dated 12.12.2002), writes that of about twenty fullerene conjectures in *Written on the Wall* only one, 841, had been settled, by Fowler's 628-vertex counterexample. A footnote adds that afterwards one more chemistry conjecture was refuted and three were proved, without naming them.
-* Fowler, Rogers, Fajtlowicz, Hansen and Caporossi, *Facts and conjectures about fullerene graphs: leapfrog, cylinder and Ramanujan fullerenes* (2001), gives counterexamples to some Graffiti conjectures. I could not access its full text to check which ones.
-* No source I found mentions counterexamples to 849, 855 or 858. Since a 2001–2002 refutation cannot be fully excluded, the claim here is that these counterexamples are **not recorded in any accessible source**, rather than that they are certainly new.
+* Fajtlowicz, *On the representation and characterization of fullerene C60* (dated 12.12.2002), writes that of about twenty fullerene conjectures in *Written on the Wall* only one, 841, had been settled, by Fowler's counterexample. A footnote adds that afterwards one more chemistry conjecture was refuted and three were proved, without naming them.
+* Fowler, Rogers, Fajtlowicz, Hansen and Caporossi, *Facts and conjectures about fullerene graphs: leapfrog, cylinder and Ramanujan fullerenes* (2001), gives counterexamples to some Graffiti conjectures. I could not access its full text.
+* No accessible source mentions counterexamples to 848, 849, 855, 858 or 859. The claim is therefore that these counterexamples are **not recorded in any accessible source**, rather than that they are certainly new. I have asked P. W. Fowler about 849, 855 and 858.
 
 Benjamin Senk, December 2026.
