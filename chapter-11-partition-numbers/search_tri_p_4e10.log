@@ -1,0 +1,2 @@
+[tri_p] B built in 1100s; 149 sparse values (largest 37027355200)
+[tri_p] n in [1, 40000000000]: 0 not representable; hardest n = 35021789591 (needed 93 of 149); 1244s

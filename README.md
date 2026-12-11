@@ -16,6 +16,7 @@ README, source code, logs and validation data.
 | [8. Scanning for the failing shape: **a third conjecture disproved**](chapter-08-shape-scan/) | A262985 (+ A262976 i/ii, A308661 C1/C2, A282426 i–iii, A275675, A275676) | **A262985 is false**: 4,570,188,846 and 17,923,456,860 are not 2^x + φ(y²) + z(z+1)/2 (the only ones ≤ 2·10¹⁰), confirmed by an independent check. The other nine hold. |
 | [9. 29 more conjectures: **a fourth disproof, at n = 2500**](chapter-09-cubic-families/) | A231555 (+ A280153 ×17, A211165, A231561 ×4, A233204 ×2, A231555 ×3) | **"Every n > 1 is x + y with x + F(y) prime" (A231555) is false**: n = 2500 fails, proved with explicit divisors and Fermat witnesses. The 28 others hold (A280153 to 10¹⁰, A211165 to 2·10⁸, the rest to 10⁶). |
 | [10. Sums of two prime counts: **three more disproofs**](chapter-10-prime-counting-pairs/) | A263020, A263107, A263100 (iii) (+ A263100 (ii), A262980) | **A263020 fails at n = 2,933,100, A263107 at n = 4,451,211, and A263100 (iii) at n = 4,758,912**, all confirmed by an independent re-implementation. Their a(n) = 1 lists are also incomplete (91 and 102 values instead of 28 and 21). A263100 (ii) holds to 10⁹ and A262980 to 10¹¹. |
+| [11. Partition numbers as the sparse part](chapter-11-partition-numbers/) | A280472, A280455 (×2), A280386, A229835 (×2), A202650 | All seven hold: four to 4·10¹⁰ (previously 10⁹ or no bound), A229835 (i)/(ii) to 10¹¹ (previously 2·10⁸), A202650 to 10¹⁰ (previously 2·10⁷). |
 
 ## How each search works
 

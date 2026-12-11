@@ -1,0 +1,2 @@
+[oct_q] B built in 184s; 277 sparse values (largest 39581557440)
+[oct_q] n in [1, 40000000000]: 0 not representable; hardest n = 22313702124 (needed 185 of 277); 361s

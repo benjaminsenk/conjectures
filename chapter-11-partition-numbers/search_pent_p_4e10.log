@@ -1,0 +1,2 @@
+[pent_p] B built in 350s; 149 sparse values (largest 37027355200)
+[pent_p] n in [1, 40000000000]: 0 not representable; hardest n = 17745812501 (needed 102 of 149); 501s
