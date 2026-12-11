@@ -1,5 +1,5 @@
 """Independent certification of counterexamples to Graffiti's fullerene conjectures
-848, 849, 855, 858 and 859 (S. Fajtlowicz, Written on the Wall, July 2004 version).
+842, 848, 849, 855, 858, 859 and 862 (S. Fajtlowicz, Written on the Wall, July 2004 version).
 
 For each graph in counterexamples.txt this script
   * checks that it is a fullerene: connected, cubic, planar, every face a pentagon or hexagon;
@@ -59,6 +59,56 @@ def inertia(G):
             M[i][p] = M[p][i] = Fraction(0)
     return pos, neg, n - pos - neg
 
+def alpha_exact(G):
+    """Exact independence number by branch and bound (bitsets as Python ints).
+    Upper bound: |R| - (size of a greedy matching in G[R]), valid since alpha <= |R| - nu.
+    Returns (alpha, a maximum independent set) - the set is checked by the caller."""
+    V = list(G); idx = {v: i for i, v in enumerate(V)}
+    adj = [0] * len(V)
+    for a, b in G.edges():
+        adj[idx[a]] |= 1 << idx[b]; adj[idx[b]] |= 1 << idx[a]
+    best = [0, 0]
+    def ub(R):
+        left, m = R, 0
+        while left:
+            v = (left & -left).bit_length() - 1; left &= ~(1 << v)
+            nb = adj[v] & left
+            if nb:
+                u = (nb & -nb).bit_length() - 1; left &= ~(1 << u); m += 1
+        return bin(R).count('1') - m
+    def rec(R, cur, sz):
+        changed = True
+        while changed:
+            changed = False
+            t = R
+            while t:
+                v = (t & -t).bit_length() - 1; t &= ~(1 << v)
+                if bin(adj[v] & R).count('1') <= 1:
+                    cur |= 1 << v; sz += 1; R &= ~(adj[v] | (1 << v)); changed = True; break
+        if not R:
+            if sz > best[0]: best[0], best[1] = sz, cur
+            return
+        if sz + ub(R) <= best[0]: return
+        bv, bd, t = -1, -1, R
+        while t:
+            v = (t & -t).bit_length() - 1; t &= ~(1 << v)
+            d = bin(adj[v] & R).count('1')
+            if d > bd: bd, bv = d, v
+        rec(R & ~(adj[bv] | (1 << bv)), cur | (1 << bv), sz + 1)
+        rec(R & ~(1 << bv), cur, sz)
+    rec((1 << len(V)) - 1, 0, 0)
+    S = [V[i] for i in range(len(V)) if best[1] >> i & 1]
+    assert len(S) == best[0] and not any(G.has_edge(a, b) for a in S for b in S)
+    return best[0], S
+
+def is_ipr(G):
+    ok, emb = nx.check_planarity(G); seen = set(); pents = []
+    for u, v in emb.edges():
+        if (u, v) not in seen:
+            f = emb.traverse_face(u, v, mark_half_edges=seen)
+            if len(f) == 5: pents.append(set(f))
+    return all(len(p & q) < 2 for k, p in enumerate(pents) for q in pents[k + 1:])
+
 def quantities(G):
     dist = dict(nx.all_pairs_shortest_path_length(G))
     E = list(G.edges())
@@ -88,6 +138,18 @@ def main():
             rhs = n - 3 + min(h_odd.values())
             bad = centers > rhs
             msg = f"centers = {centers} > n - 3 + min h_odd = {n} - 3 + {min(h_odd.values())} = {rhs}"
+        elif conj in ("842", "842b"):
+            a, _ = alpha_exact(G)
+            hm = max(h.values()); vs = [v for v in G if h[v] == hm]
+            bounds = sorted(set(even[v] - 2 for v in vs))
+            bad = all(a > b for b in bounds) if conj == "842" else any(a > b for b in bounds)
+            msg = f"alpha = {a} > e(v*) - 2 = {bounds} for the {len(vs)} vertices v* maximizing h (h = {hm})"
+        elif conj == "862":
+            a, _ = alpha_exact(G)
+            dist = dict(nx.all_pairs_shortest_path_length(G))
+            m = max(even[v] - sum(1 for x, y in G.edges() if dist[v][x] == dist[v][y] and dist[v][x] % 2 == 0) for v in G)
+            bad = is_ipr(G) and a < 1 + m
+            msg = f"IPR = {is_ipr(G)}; alpha = {a} < 1 + max(e(v) - h_even(v)) = 1 + {m} = {1 + m}"
         elif conj == "848":
             mean_e = Fraction(sum(even.values()), n)
             bad = nneg > mean_e

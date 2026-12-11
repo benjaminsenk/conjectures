@@ -11,4 +11,15 @@ C120 [848] inertia (+,-,0) = (60,60,0): negative eigenvalues = 60 > mean e(v) = 
 C120 [848] inertia (+,-,0) = (60,60,0): negative eigenvalues = 60 > mean e(v) = 899/15 = 59.9333 -> COUNTEREXAMPLE
 C120 [848] inertia (+,-,0) = (60,60,0): negative eigenvalues = 60 > mean e(v) = 1197/20 = 59.8500 -> COUNTEREXAMPLE
 C140 [859] inertia (+,-,0) = (73,67,0): min h = 27 > 2 * radius = 2 * 13 = 26 -> COUNTEREXAMPLE
+C28 [842] inertia (+,-,0) = (16,12,0): alpha = 12 > e(v*) - 2 = [11] for the 12 vertices v* maximizing h (h = 11) -> COUNTEREXAMPLE
+C30 [842] inertia (+,-,0) = (17,13,0): alpha = 13 > e(v*) - 2 = [12] for the 2 vertices v* maximizing h (h = 13) -> COUNTEREXAMPLE
+C84 [862] inertia (+,-,0) = (42,39,3): IPR = True; alpha = 36 < 1 + max(e(v) - h_even(v)) = 1 + 36 = 37 -> COUNTEREXAMPLE
+C92 [862] inertia (+,-,0) = (48,44,0): IPR = True; alpha = 40 < 1 + max(e(v) - h_even(v)) = 1 + 40 = 41 -> COUNTEREXAMPLE
+C94 [862] inertia (+,-,0) = (48,46,0): IPR = True; alpha = 41 < 1 + max(e(v) - h_even(v)) = 1 + 41 = 42 -> COUNTEREXAMPLE
+C94 [862] inertia (+,-,0) = (49,45,0): IPR = True; alpha = 41 < 1 + max(e(v) - h_even(v)) = 1 + 41 = 42 -> COUNTEREXAMPLE
+C96 [862] inertia (+,-,0) = (51,45,0): IPR = True; alpha = 42 < 1 + max(e(v) - h_even(v)) = 1 + 42 = 43 -> COUNTEREXAMPLE
+C96 [862] inertia (+,-,0) = (50,46,0): IPR = True; alpha = 42 < 1 + max(e(v) - h_even(v)) = 1 + 42 = 43 -> COUNTEREXAMPLE
+C100 [862] inertia (+,-,0) = (52,48,0): IPR = True; alpha = 44 < 1 + max(e(v) - h_even(v)) = 1 + 44 = 45 -> COUNTEREXAMPLE
+C100 [862] inertia (+,-,0) = (53,47,0): IPR = True; alpha = 44 < 1 + max(e(v) - h_even(v)) = 1 + 44 = 45 -> COUNTEREXAMPLE
+C100 [862] inertia (+,-,0) = (52,48,0): IPR = True; alpha = 44 < 1 + max(e(v) - h_even(v)) = 1 + 44 = 45 -> COUNTEREXAMPLE
 ALL CERTIFIED
