@@ -23,6 +23,7 @@ README, source code, logs and validation data.
 | Chapter | Conjectures | Result |
 |---|---|---|
 | [1. Graffiti.pc Conjecture 402: **disproved**](graph-theory/chapter-01-wowii-402/) | Written on the Wall II 402 (+ 25 other open WOWII conjectures, 4 TxGraffiti conjectures) | **WOWII 402 is false**: γ₂ ≤ 2(isolates(G[A_δ]) + \|{v : \|N(v)∩A_Δ\| = 1}\| + γ_t) fails on 11-vertex graphs (minimum order; 215 examples found), and an infinite family on 4t+5 vertices has γ₂ = t+3 against a bound of 4. The other 25 open WOWII conjectures hold on all connected graphs with ≤ 10 vertices. |
+| [2. Graffiti fullerene conjectures: **three disproved**](graph-theory/chapter-02-graffiti-fullerenes/) | Written on the Wall 849, 855, 858 (+ 841, 846, 848, 851, 852, 853, 856, 859) | **849, 855 and 858 are false**: smallest counterexamples C76 (C54 under a lenient reading), C54 and C50, found among all 170,917 fullerenes up to C82 and certified with exact eigenvalue counts. The other seven hold up to C82 (841 was already refuted by Fowler at C628). |
 
 ## How each number-theory search works
 

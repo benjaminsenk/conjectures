@@ -1,0 +1,8 @@
+C50 [858] inertia (+,-,0) = (27,22,1): centers = 50 > n - 3 + min h_odd = 50 - 3 + 2 = 49 -> COUNTEREXAMPLE
+C54 [855] inertia (+,-,0) = (28,26,0): positive eigenvalues = 28 < 2(max h - min h) = 2(22 - 7) = 30 -> COUNTEREXAMPLE
+C54 [855] inertia (+,-,0) = (29,25,0): positive eigenvalues = 29 < 2(max h - min h) = 2(22 - 6) = 32 -> COUNTEREXAMPLE
+C54 [849b] inertia (+,-,0) = (28,26,0): negative eigenvalues = 26; vertices maximizing h (h = 18): 6; even-distance counts there: [25, 27, 29] (some maximizer violates) -> COUNTEREXAMPLE
+C60 [855] inertia (+,-,0) = (33,27,0): positive eigenvalues = 33 < 2(max h - min h) = 2(25 - 8) = 34 -> COUNTEREXAMPLE
+C60 [855] inertia (+,-,0) = (32,28,0): positive eigenvalues = 32 < 2(max h - min h) = 2(25 - 8) = 34 -> COUNTEREXAMPLE
+C76 [849] inertia (+,-,0) = (39,37,0): negative eigenvalues = 37; vertices maximizing h (h = 24): 1; even-distance counts there: [36] (every maximizer violates) -> COUNTEREXAMPLE
+ALL CERTIFIED
