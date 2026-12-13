@@ -1,0 +1,1 @@
+Q??CA?__a_@_a_BCA_`_OOW?`_?: connected cubic, n = 18, alpha = 6, m = 12, (1 + m)/2 = 6.5 -> COUNTEREXAMPLE

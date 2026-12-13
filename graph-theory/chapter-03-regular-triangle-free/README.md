@@ -1,6 +1,6 @@
-# Graph theory, chapter 3: two Graffiti conjectures on regular triangle-free graphs are false
+# Graph theory, chapter 3: three Graffiti conjectures on regular graphs are false
 
-**Result.** Conjectures **876** and **886** of Siemion Fajtlowicz's *Written on the Wall* (July 2004 version) are false. Both concern regular triangle-free graphs.
+**Result.** Conjectures **770**, **876** and **886** of Siemion Fajtlowicz's *Written on the Wall* (July 2004 version) are false. 876 and 886 concern regular triangle-free graphs; 770 concerns cubic graphs.
 
 Fajtlowicz proved 876 for cubic graphs and wrote that he thought it "should be false for d = 4". This confirms his guess.
 
@@ -46,6 +46,20 @@ All 34 are listed in `counterexamples_886.txt`.
 
 All 27 are listed in `counterexamples_876.txt`.
 
+## Conjecture 770 (cubic graphs)
+
+> *"Let m = max e(v), where e(v) is the number of vertices at even distance from v. If G is cubic then the independence number of G is ≥ (1 + m)/2."*
+
+The neighbouring Conjecture 769 (α ≤ m) was refuted by Caporossi, Hansen and Pujol with an 18-vertex graph, as recorded in *Written on the Wall*. 770 had no recorded status.
+
+**It is false.** Exactly one of the 41,301 connected cubic graphs on 18 vertices violates it, and every connected cubic graph on at most 16 vertices satisfies it. In the counterexample `Q??CA?__a_@_a_BCA_`_OOW?`_?`:
+* α = 6, computed by brute force over all 2¹⁸ vertex subsets;
+* m = 12, so the bound is 13/2.
+
+The graph satisfies 769 (6 ≤ 12), so it is not the Caporossi–Hansen–Pujol example. Its edges are 0-6, 0-9, 0-12, 1-7, 1-10, 1-16, 2-8, 2-15, 2-17, 3-10, 3-14, 3-15, 4-11, 4-12, 4-13, 5-11, 5-13, 5-14, 6-9, 6-12, 7-16, 7-17, 8-16, 8-17, 9-13, 10-15, 11-14. Files: `screen_770.py` and `certify_770.py` (output in `certify_770_output.txt`).
+
+Conjecture **775** depends on an initial chip placement for the chip-firing game that the text does not specify, so it was not tested.
+
 ## Search range
 
 Generated with nauty (`geng -c -t -d<d> -D<d> <n>`):
@@ -70,6 +84,6 @@ The 4-regular graphs on 16 vertices (16,828 of them) were not finished.
 | `screen_rtf.py` | The screen. Red and blue cliques and independent sets come from an exact independence-number search (from chapter 2). |
 | `certify.py` | Independent check of all 34 + 27 counterexamples. It confirms that each graph is connected, regular and triangle-free, computes the red independence number by plain exhaustive search over vertex subsets, and computes ω(v) directly from breadth-first distances. Output: `certify_output.txt`. |
 
-A web search on 13 Dec 2026 found no earlier counterexample to 876 or 886.
+A web search on 13 Dec 2026 found no earlier counterexample to 770, 876 or 886.
 
 Benjamin Senk, December 2026.
