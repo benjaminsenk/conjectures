@@ -1,0 +1,138 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amssymb,booktabs,url,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem*{conj}{Conjecture}
+
+\title{Counterexamples to eight Graffiti conjectures on fullerenes and cubic graphs}
+\author{Benjamin Senk}
+\address{Faculty of Mathematics and Physics, University of Ljubljana, Slovenia}
+% \email{...}   % TODO: add your e-mail address
+\date{December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Siemion Fajtlowicz's \emph{Written on the Wall} records the conjectures of his program Graffiti. Its fullerene section contains about twenty conjectures, which Graffiti generated from a sample of roughly a hundred fullerenes. We test them against every fullerene with at most $102$ vertices ($1\,798\,256$ isomers) and every isolated-pentagon (IPR) fullerene with at most $140$ vertices ($578\,806$ isomers). Seven of them are false: Conjectures 842, 848, 849, 855, 858, 859 and 862. So is Conjecture~850 from the same section, which concerns cubic graphs of girth five. For each we give the smallest counterexample within the search range. Every counterexample is certified with exact arithmetic: the numbers of positive and negative eigenvalues come from Sylvester's law of inertia over $\mathbb{Q}$, and independence numbers come from two independent exact algorithms.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Graffiti, the conjecture-making program of S.~Fajtlowicz, has produced several hundred conjectures in graph theory. They are collected, with comments on their status, in \emph{Written on the Wall}~\cite{wow}. Conjectures 841--862 concern fullerenes: cubic plane graphs in which every face is a pentagon or a hexagon, and which therefore have exactly twelve pentagonal faces. They also include one conjecture on cubic graphs of girth five. Graffiti derived these conjectures from a small sample of fullerenes, consisting of Babi\'c's stable and unstable isomers together with further examples~\cite{wow}.
+
+By December 2002 only Conjecture~841 had been settled: Fowler refuted it with a fullerene on $628$ vertices~\cite{fajtlowicz2002}. A footnote in~\cite{fajtlowicz2002} adds that one further chemistry conjecture had been refuted and three had been proved, without naming them. Fowler, Rogers, Fajtlowicz, Hansen and Caporossi~\cite{fowler2001} give counterexamples to some Graffiti conjectures on fullerenes. We have not been able to consult that chapter, and we found no source that refutes any of the conjectures treated here. Conjecture~843, the bound $\alpha\ge n/2-8$, is false as a consequence of the theorem of Faria, Klein and Stehl\'ik~\cite{fks}, and we do not consider it further.
+
+Exhaustive generation of fullerenes~\cite{buckygen} makes it possible to test these conjectures on all small fullerenes. Doing so, we find that eight of them are false.
+
+\section{Notation}
+
+Let $G$ be a connected graph on $n$ vertices with adjacency eigenvalues $\lambda_1\ge\dots\ge\lambda_n$. We write $n^+$ and $n^-$ for the numbers of positive and negative eigenvalues. Distances are graph distances, and $\operatorname{ecc}(v)$ is the eccentricity of $v$.
+
+Following~\cite{wow}, an edge $xy$ is \emph{$v$-horizontal} if $d(v,x)=d(v,y)$. For a vertex $v$ we define:
+\begin{itemize}
+\item $h(v)$, the number of $v$-horizontal edges;
+\item $h_{\mathrm{odd}}(v)$ and $h_{\mathrm{even}}(v)$, the numbers of $v$-horizontal edges whose endpoints are at odd, respectively even, distance from $v$;
+\item $e(v)$, the number of vertices at even distance from $v$ (including $v$ itself);
+\item $w(v)=n-e(v)$, the number of vertices at odd distance from $v$.
+\end{itemize}
+A \emph{center} is a vertex of minimum eccentricity, and $\alpha(G)$ is the independence number. A fullerene is IPR if no two of its pentagons share an edge.
+
+\section{The conjectures}
+
+We quote the conjectures from~\cite{wow}, in the notation above.
+
+\begin{itemize}
+\item[842.] Let $v$ maximize $h$. If $G$ is a fullerene then $\alpha(G)\le e(v)-2$.
+\item[848.] If $G$ is a fullerene then $n^-\le \frac1n\sum_v e(v)$.
+\item[849.] Let $v$ maximize $h$. If $G$ is a fullerene then $n^-\le e(v)$.
+\item[850.] If $G$ is a cubic graph of girth $5$ then $n^-\le 1+\min_v w(v)$.
+\item[855.] If $G$ is a fullerene then $n^+\ge 2\bigl(\max_v h(v)-\min_v h(v)\bigr)$.
+\item[858.] If $G$ is a fullerene then the number of centers is at most $n-3+\min_v h_{\mathrm{odd}}(v)$.
+\item[859.] If $G$ is a fullerene then $\min_v h(v)\le 2\operatorname{rad}(G)$.
+\item[862.] If $G$ is an IPR fullerene then $\alpha(G)\ge 1+\max_v\bigl(e(v)-h_{\mathrm{even}}(v)\bigr)$.
+\end{itemize}
+
+In 842 and 849 the maximizer of $h$ need not be unique. We report two readings. Under the \emph{strict} reading, $G$ is a counterexample if the inequality fails for every maximizer. Under the \emph{lenient} reading, it is enough that the inequality fails for some maximizer.
+
+Fajtlowicz notes that without the summand $1$, the inequality in 862 is a known theorem. Conjecture~862 therefore asserts that this bound is never attained by an IPR fullerene.
+
+\section{Results}
+
+\begin{theorem}
+Conjectures 842, 848, 849, 850, 855, 858, 859 and 862 of~\cite{wow} are false. Table~\ref{tab:main} gives the smallest counterexample to each within the search range.
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}l p{4.1cm} p{3.4cm} p{4.6cm}@{}}
+\toprule
+Conj. & smallest counterexample & the inequality there & further counterexamples \\
+\midrule
+842 & $T_d$-$C_{28}$ (strict reading) & $\alpha=12>e(v)-2=11$ & 16 up to $C_{60}$; none among IPR up to $C_{100}$\\
+848 & a unique isomer of $C_{102}$ (IPR) & $n^-=51>\tfrac{866}{17}\approx 50.94$ & none up to $C_{100}$; 12 among IPR up to $C_{140}$\\
+849 & an isomer of $C_{76}$ (strict) & $n^-=37>e(v)=36$ & 99 up to $C_{102}$\\
+    & an isomer of $C_{54}$ (lenient) & & 265 up to $C_{102}$\\
+850 & two cubic graphs of girth 5 on 18 vertices & $n^-=9>1+7$ & 547 on 20 vertices, 31\,442 on 22\\
+855 & two isomers of $C_{54}$ & $n^+=28<2(22-7)=30$ & 1\,051 up to $C_{102}$\\
+858 & an isomer of $C_{50}$ & $50$ centers $>50-3+2$ & 16 up to $C_{102}$\\
+859 & an IPR isomer of $C_{140}$ & $\min h=27>2\cdot 13$ & none among fullerenes up to $C_{102}$\\
+862 & an IPR isomer of $C_{84}$ & $\alpha=36<1+36$ & 9 among IPR up to $C_{100}$\\
+\bottomrule
+\end{tabular}
+\caption{Smallest counterexamples found. For 842, 848, 849, 850, 855 and 858 the counterexample listed is the smallest overall. For 859 and 862 it is the smallest among the graphs searched (see Section~\ref{sec:method}).}
+\label{tab:main}
+\end{table}
+
+Some remarks on the counterexamples:
+\begin{itemize}
+\item \emph{842.} The counterexample is the tetrahedral fullerene $C_{28}$. It has $\alpha=12$, and its twelve vertices maximizing $h$ (with $h=11$) all have $e(v)=13$.
+\item \emph{858.} The $C_{50}$ counterexample is self-centered: all $50$ of its vertices are centers. Fajtlowicz remarks in~\cite{wow} that he was surprised Graffiti made such a weak conjecture.
+\item \emph{855.} Counterexamples become more frequent as $n$ grows, and the gap reaches $23$ at $C_{98}$.
+\item \emph{848.} It holds for all $1\,456\,598$ fullerenes up to $C_{100}$. It fails for exactly one of the $341\,658$ isomers of $C_{102}$, which is an IPR isomer.
+\item \emph{862.} In every counterexample found, $\alpha$ equals $\max_v(e(v)-h_{\mathrm{even}}(v))$, so the bound from Fajtlowicz's theorem is attained.
+\end{itemize}
+
+All counterexamples are given in graph6 format in the repository~\cite{repo}.
+
+We also note the following.
+\begin{itemize}
+\item Conjectures 841, 846, 851, 852, 853 and 856 hold for all fullerenes up to $C_{102}$ and all IPR fullerenes up to $C_{140}$. In 851 we read ``maximum sphere'' as the sphere of radius $\operatorname{ecc}(v)$.
+\item Conjectures 845 and 860 hold for all fullerenes up to $C_{60}$ and all IPR fullerenes up to $C_{100}$.
+\item Conjecture 861, $\sum_{\lambda>0}\lambda\ge 3n/4+1.6$ for IPR fullerenes, fails as printed only for $C_{60}$ itself: there the left side is $93.1616\ldots/2<46.6$. Every other IPR isomer up to $C_{140}$ satisfies it with a margin of at least $0.31$. Since $C_{60}$ was certainly in Graffiti's sample, the constant was presumably rounded, and we do not count 861 as refuted.
+\item Conjecture 844 as printed, $\alpha\ge|\{i:\lambda_i\ge -1\}|$, fails for almost every fullerene. We suspect a transcription error and do not count it either.
+\end{itemize}
+
+\section{Method and certification}\label{sec:method}
+
+\emph{Generation.} Fullerenes were generated with \texttt{buckygen}~\cite{buckygen}. The generated counts agree with the known isomer counts: for example $1\,812$ isomers of $C_{60}$, $285\,914$ of $C_{100}$ and $341\,658$ of $C_{102}$; and $1$, $450$ and $121\,354$ IPR isomers of $C_{60}$, $C_{100}$ and $C_{140}$. Cubic graphs of girth at least five were generated with \texttt{geng} from nauty~\cite{nauty}. The counts for $n=10,\dots,22$ ($1,2,9,49,455,5\,783,90\,938$) agree with the known values.
+
+\emph{Screening.} The eigenvalue and distance conjectures were screened with a C program (Householder tridiagonalization and QL iteration). Its output agrees with an independent numpy implementation on all fullerenes up to $C_{82}$. The conjectures involving $\alpha$ or the largest induced bipartite subgraph were screened with exact integer programs, solved with CBC. These programs include constraints of the form ``at most $\lfloor|F|/2\rfloor$ vertices of each face $F$''. They were checked against brute force on all fullerenes up to $C_{30}$. Because exact $\alpha$ is costly, these conjectures were checked only on fullerenes up to $C_{60}$ and IPR fullerenes up to $C_{100}$. For the same reason, Conjecture 859 was checked only on all fullerenes up to $C_{102}$ and IPR fullerenes up to $C_{140}$, so a smaller non-IPR counterexample to 859 could exist between $C_{104}$ and $C_{138}$.
+
+\emph{Certification.} Each counterexample was re-verified by a separate program that shares no code with the screens. This program:
+\begin{itemize}
+\item checks that the graph is a fullerene (connected, cubic and planar, with twelve pentagonal faces and all other faces hexagons), and that it is IPR where this is claimed;
+\item computes $n^+,n^-$ and $n^0$ exactly, by symmetric Gaussian elimination over $\mathbb{Q}$ (Sylvester's law of inertia);
+\item computes $\alpha$ by an exact branch-and-bound search, which agrees with the integer programs and returns an independent set that is checked explicitly;
+\item computes all distance-based quantities from breadth-first search.
+\end{itemize}
+The inertia routine and the independence search were also tested against numpy and brute force on random graphs. All code and data are available in~\cite{repo}.
+
+\section*{Acknowledgements}
+The computer search and verification were carried out with the help of an AI assistant (Claude, Anthropic). All results were checked with independent code.
+
+\begin{thebibliography}{9}
+\bibitem{buckygen} G.~Brinkmann, J.~Goedgebeur and B.~D.~McKay, Generation of fullerenes, \emph{J. Chem. Inf. Model.} \textbf{52} (2012), 2910--2918.
+\bibitem{fajtlowicz2002} S.~Fajtlowicz, On the representation and characterization of fullerene $C_{60}$, preprint, 2002 (Optimization Online 2003/02/603).
+\bibitem{wow} S.~Fajtlowicz, \emph{Written on the Wall}, list of conjectures of Graffiti, version of July 2004.
+\bibitem{fks} L.~Faria, S.~Klein and M.~Stehl\'ik, Odd cycle transversals and independent sets in fullerene graphs, \emph{SIAM J. Discrete Math.} \textbf{26} (2012), 1458--1469.
+\bibitem{fowler2001} P.~W.~Fowler, K.~M.~Rogers, S.~Fajtlowicz, P.~Hansen and G.~Caporossi, Facts and conjectures about fullerene graphs: leapfrog, cylinder and Ramanujan fullerenes, in: \emph{Algebraic Combinatorics and Applications}, Springer, 2001, 134--146.
+\bibitem{nauty} B.~D.~McKay and A.~Piperno, Practical graph isomorphism, II, \emph{J. Symbolic Comput.} \textbf{60} (2014), 94--112.
+\bibitem{repo} B.~Senk, Computational verification and counterexamples, \url{https://github.com/benjaminsenk/conjectures/tree/main/graph-theory/chapter-02-graffiti-fullerenes}, 2026.
+\end{thebibliography}
+
+\end{document}
