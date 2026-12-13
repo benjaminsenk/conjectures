@@ -1,0 +1,62 @@
+886  n=13 d=4 L?AAFboy?{BoJ_: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=13 d=4 L?AAFbgu@kDoF_: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M??EEBojBWBoFOKo?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M??EEBojAwFOJODo?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M??EEBojAwDoFOKo?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M??E@_mFeQWgm?\??: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M??EDb_M`k@kV?r??: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M??E@fGJ`hPgV?{??: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M?AADb_\@[@wu?Eg?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M?AADb_Z@k@wu?Eg?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M?AEBAoZ@k@ku?Eo?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=14 d=4 M?`@?boNF_WWBoBo?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??CE@oyDgDWFOT_@s?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??CE@oyBKEWFOf?@s?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??CE@oMPM[_f?U_@s?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??CE@oMPMT_t?U_@s?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??CE@oJPe\?T_f?@s?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??CE@oJPeV?t?R_@s?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??ED@_uDgL_EoBgAk?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??ED@_uDgL_EoBWAs?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??ED@_uDgL_BoDgBK?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??ED@_uDgFODWBgHg?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??ED@OM`k\?t?BW@k?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??ED?WDp[JGm?pGKc?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??ED?WDo]N?u?hGKc?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N??E@_iiBgGiqOF_Qc?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N?BDA_gE?{DgSgwCOM?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=15 d=4 N?`D@PODF_F_BgOsOM?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=16 d=5 O??CABo{Fo]_JoBwBw?]_: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=16 d=5 O??CABo{FW^?BwLoBw?]_: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=16 d=5 O??CE@o{FW^?LoBkBw?^?: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=16 d=5 O??E@_qoSZHk}?|?Dq?{_: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=16 d=5 O??E@_qoSZHk}?z?Bq@k_: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+886  n=16 d=5 O??E@_qoSZHkz?v?FQ@k_: bipartite=False radius=3 red independence=2 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMV_Eob_R_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMV_Dod_R_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMToEoR_p_Wo?: min omega = 3 (at vertex 13) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTgUOR_R_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTgMOb_R_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTgTOT_R_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTgLOd_R_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTgLOT_b_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTgEoR_q_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTgDoT_q_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTgDoR_s_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMPwUOR_p_Wo?: min omega = 3 (at vertex 13) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMPwEoq_p_Wo?: min omega = 3 (at vertex 2) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTKN?T_b_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMTKF_T_q_Wo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMPkEor?q_Wo?: min omega = 3 (at vertex 2) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???E?xMPkDot?q_Wo?: min omega = 3 (at vertex 2) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???FB_uDKN?DoBgBo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???FB_uDKM_EoBgBo?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N???FB_uDKM_AwF_Bo?: min omega = 3 (at vertex 13) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N??CABo{F_F_BoBo@w?: min omega = 3 (at vertex 2) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N??CABo{F_DoFOBo@w?: min omega = 3 (at vertex 4) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N??CE@o{F_DoBWF_@w?: min omega = 3 (at vertex 1) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N??CE@o{F_DgBgF_@w?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N??CBAWeSqIoXGJ_Ko?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N??CBAWeSqIoHgZ?Ko?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+876  n=15 d=4 N?AA@B_uDoN?DoBo?{?: min omega = 3 (at vertex 14) < d = 4 -> COUNTEREXAMPLE
+ALL CERTIFIED
