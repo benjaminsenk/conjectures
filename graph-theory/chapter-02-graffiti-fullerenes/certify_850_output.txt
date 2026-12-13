@@ -1,0 +1,3 @@
+Q???C@?K@O@aw?OoBG?h?@aAA_?: n=18 cubic, girth 5, inertia (+,-,0) = (9,9,0), min w = 7: 9 negative eigenvalues > 1 + 7 -> COUNTEREXAMPLE
+Q???C@?K@O@ag_p?AD?J?E_@B??: n=18 cubic, girth 5, inertia (+,-,0) = (9,9,0), min w = 7: 9 negative eigenvalues > 1 + 7 -> COUNTEREXAMPLE
+ALL CERTIFIED

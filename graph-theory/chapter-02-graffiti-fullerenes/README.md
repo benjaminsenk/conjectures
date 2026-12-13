@@ -1,4 +1,4 @@
-# Graph theory, chapter 2: seven Graffiti fullerene conjectures are false
+# Graph theory, chapter 2: eight Graffiti conjectures from the fullerene section are false
 
 **Result.** Five fullerene conjectures from Siemion Fajtlowicz's *Written on the Wall* (the list of conjectures of his program Graffiti; July 2004 version), **848, 849, 855, 858 and 859**, are false.
 
@@ -66,6 +66,33 @@ These follow Fajtlowicz's text. G is a fullerene with n vertices, and λ denotes
 * Larger non-IPR fullerenes (C104–C140) were not searched, so a smaller counterexample may exist there.
 
 All witnesses (graph6, with their index in buckygen's output order) are in `counterexamples.txt`.
+
+## Conjecture 850 (cubic graphs of girth 5)
+
+*"Let w(v) be the number of vertices at odd distance from v, and let m be the minimum of w. If G is a cubic graph of girth 5 then the number of negative eigenvalues of G is not more than 1 + m."*
+
+This conjecture sits in the same section of *Written on the Wall* as the fullerene conjectures, and it is **false**.
+
+* All connected cubic graphs of girth ≥ 5 were generated with nauty (`geng -c -d3 -D3 -tf n`). The counts 1, 2, 9, 49, 455, 5,783 and 90,938 for n = 10, …, 22 match the known values.
+* The smallest counterexamples are **two graphs on 18 vertices**, both of girth exactly 5: `Q???C@?K@O@aw?OoBG?h?@aAA_?` and `Q???C@?K@O@ag_p?AD?J?E_@B??`.
+* Each has **9** negative eigenvalues (exact inertia (9, 9, 0)), while min w = 7, so the bound is 8.
+* There are 547 counterexamples on 20 vertices and 31,442 on 22.
+* No source I found mentions a counterexample.
+
+Files: `screen_850.py` (screen) and `certify_850.py` (exact certification, output in `certify_850_output.txt`).
+
+## A note on Conjecture 105 (trees)
+
+*"If G is a tree then the range of the degree sequence ≤ the range of transmission of distance."*
+
+Aouchiche, Caporossi and Hansen (*Variable Neighborhood Search for Extremal Graphs 8: Variations on Graffiti 105*, Les Cahiers du GERAD G-2001-29) proved it for trees, with equality only for stars. That characterization corresponds to reading "range" as max − min.
+
+If "range" is instead read as the number of distinct values (the glossary of Brewster, Dinneen and Faber uses this for some invariants), it fails:
+* The 16-vertex tree `:O`EShQ`]{LY`vn` has 5 distinct degrees (1, 2, 3, 4, 5) but only 4 distinct transmissions (30, 34, 40, 54).
+* There is a second counterexample on 19 vertices.
+* All trees up to 19 vertices were checked (`screen_trees_105_578.py`).
+
+Since the conjecture is proved under its standard reading, this is **not** claimed as a disproof. In the same run, Conjecture 578 (for trees, radius ≤ number of distinct positive eigenvalues) holds for all trees up to 19 vertices.
 
 ## Verification
 
