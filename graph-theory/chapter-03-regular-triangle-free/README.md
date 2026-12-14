@@ -31,9 +31,10 @@ Both are non-bipartite with radius 3, but no 3 vertices are pairwise at distance
 | 13 | 4 | 31 | **2** |
 | 14 | 4 | 220 | 10 |
 | 15 | 4 | 1,606 | 16 |
+| 16 | 4 | 16,828 | 27 |
 | 16 | 5 | 388 | 6 |
 
-All 34 are listed in `counterexamples_886.txt`.
+The 34 on at most 15 vertices and the 5-regular ones on 16 vertices are listed in `counterexamples_886.txt`; the 27 four-regular ones on 16 vertices are in `counterexamples_886_4reg16.txt`.
 
 ## Conjecture 876
 
@@ -43,6 +44,7 @@ All 34 are listed in `counterexamples_886.txt`.
 * For example, in `N???E?xMV_Eob_R_Wo?` vertex 3 has 9 vertices at odd distance and 6 horizontal edges at odd distance, so ω(3) = 3 < 4.
 * Every regular triangle-free graph on at most 14 vertices satisfies 876.
 * No counterexample exists among the 388 five-regular triangle-free graphs on 16 vertices.
+* Among the 16,828 four-regular triangle-free graphs on 16 vertices, 795 are counterexamples (worst case ω(v) = 1 < 4).
 
 All 27 are listed in `counterexamples_876.txt`.
 
@@ -66,14 +68,13 @@ Generated with nauty (`geng -c -t -d<d> -D<d> <n>`):
 * every connected regular triangle-free graph on at most **14** vertices, of every degree;
 * all 4-regular ones on 15 vertices;
 * all 5-regular ones on 16 vertices;
+* all 4-regular ones on 16 vertices (16,828, completed 14 Dec 2026);
 * all 6-regular ones on at most 14 vertices.
-
-The 4-regular graphs on 16 vertices (16,828 of them) were not finished.
 
 ## Other conjectures in the same section
 
 * **889** (a blue clique, i.e. a set of vertices pairwise at distance ≥ 3, has at least w/4 vertices, where w is the largest number of vertices at odd distance from one vertex). Read with the bound w/4 rounded up, this fails for K₅,₅ and K₇,₇ (blue clique number 1, w/4 = 5/4, 7/4). Read with the bound rounded down, or as a real-number inequality on whole cliques, the question is only one of rounding in trivial complete bipartite graphs. It is **not** claimed here.
-* **890** (blue clique number ≥ residue of the square of G) and **894** (for cubic triangle-free graphs, the largest set of vertices pairwise at distance ≤ 2 has at most 2·girth vertices) hold throughout the range above (894 for cubic graphs up to 16 vertices).
+* **890** (blue clique number ≥ residue of the square of G) and **894** (for cubic triangle-free graphs, the largest set of vertices pairwise at distance ≤ 2 has at most 2·girth vertices) hold throughout the range above, including all 4-regular graphs on 16 vertices for 890 (894 for cubic graphs up to 16 vertices).
 * **882** was proved by Fajtlowicz. **880** and **881** were disproved earlier, as recorded in *Written on the Wall*.
 * 863, 864, 868, 877, 891 and 893 use invariants ("counter-independence", "span", "spanning set") that the text does not define clearly enough to test.
 

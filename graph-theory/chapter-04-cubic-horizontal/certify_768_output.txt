@@ -1,0 +1,6 @@
+O??CA?_sF?B_F?BG?[@E?  n=16  alpha=7 (independent set [0, 1, 2, 3, 4, 5, 14])  avg e=37/4  min h=2  bound=29/4  -> COUNTEREXAMPLE
+Q????A?oD?b_E_SOHG@H?Gg?F??  n=18  alpha=8 (independent set [0, 1, 2, 3, 4, 5, 6, 7])  avg e=91/9  min h=2  bound=73/9  -> COUNTEREXAMPLE
+Q????A?WCoW_DCS_@K?R?Go?e??  n=18  alpha=8 (independent set [0, 1, 2, 3, 4, 5, 6, 7])  avg e=91/9  min h=2  bound=73/9  -> COUNTEREXAMPLE
+Q????A?WC@{?U?L?BO?Y??w?F??  n=18  alpha=8 (independent set [0, 1, 2, 3, 4, 5, 6, 7])  avg e=91/9  min h=2  bound=73/9  -> COUNTEREXAMPLE
+Q???C@?GF?KG_KEGBA?k?@o?M??  n=18  alpha=8 (independent set [0, 1, 2, 13, 14, 15, 16, 17])  avg e=92/9  min h=2  bound=74/9  -> COUNTEREXAMPLE
+Q???C@?K@OPAEOWOOD?L?D_@E??  n=18  alpha=8 (independent set [0, 5, 6, 8, 9, 10, 12, 13])  avg e=91/9  min h=2  bound=73/9  -> COUNTEREXAMPLE

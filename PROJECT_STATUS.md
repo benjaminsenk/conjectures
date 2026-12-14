@@ -38,6 +38,7 @@ There are also two small errata (A390795: a(78) = 1; A232174: a(66) = 1) and man
 | WoW 859 | IPR C140 | 〃 |
 | WoW 862 (IPR) | IPR C84 | 〃 |
 | WoW 770 (cubic) | 18 vertices | graph-theory/chapter-03-regular-triangle-free |
+| WoW 768 (cubic) | 16 vertices (α = 7 < 29/4) | graph-theory/chapter-04-cubic-horizontal |
 | WoW 876 (regular triangle-free) | 15 vertices (Fajtlowicz suspected it false for d = 4) | 〃 |
 | WoW 886 (regular triangle-free) | 13 vertices | 〃 |
 
@@ -101,5 +102,5 @@ There are also two small errata (A390795: a(78) = 1; A232174: a(66) = 1) and man
 ## 7. Resume prompt (paste into a new chat to continue this project)
 
 ```
-I'm Benjamin Senk (student, UL FMF). With Claude I disproved 19 published conjectures (7 number theory from Zhi-Wei Sun's OEIS entries, 12 graph theory from Graffiti's "Written on the Wall" lists). Everything is in my GitHub repo benjaminsenk/conjectures. Please clone it and read PROJECT_STATUS.md first: it lists all results, pending items (OEIS submissions, Formal Conjectures PR #10214, emails to DeLaViña and Fowler, a draft paper), what was already tried, and our working standards. Then help me with: <WHAT I NEED NOW, e.g. "Fowler replied, here is his email: ...">.
+I'm Benjamin Senk (student, UL FMF). With Claude I disproved 20 published conjectures (7 number theory from Zhi-Wei Sun's OEIS entries, 13 graph theory from Graffiti's "Written on the Wall" lists). Everything is in my GitHub repo benjaminsenk/conjectures. Please clone it and read PROJECT_STATUS.md first: it lists all results, pending items (OEIS submissions, Formal Conjectures PR #10214, emails to DeLaViña and Fowler, a draft paper), what was already tried, and our working standards. Then help me with: <WHAT I NEED NOW, e.g. "Fowler replied, here is his email: ...">.
 ```
