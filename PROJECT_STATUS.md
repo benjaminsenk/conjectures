@@ -1,6 +1,6 @@
 # Conjecture project: status and handoff
 
-*Last updated: 14 Dec 2026. Owner: Benjamin Senk (UL FMF). The work was done with Claude (Anthropic) in one long chat.*
+*Last updated: 14 Dec 2026 (evening). Owner: Benjamin Senk (UL FMF). The work was done with Claude (Anthropic) in one long chat.*
 
 Use this file to resume the project in a new chat, or to remember where everything stands. The resume prompt is at the bottom.
 
@@ -53,7 +53,7 @@ There are also two small errata (A390795: a(78) = 1; A232174: a(66) = 1) and man
 | **OEIS: the other 6 disproofs + 3 optional corrections** | Texts ready in `OEIS_submissions.md` (sent in the chat) | Submit one at a time as the draft limit allows. Order: A302984, A262985, A263020, A263107, A263100, A231555, then A390795, A232174, A157237 |
 | **Formal Conjectures PR #10214** (WOWII 402 refuted; issue #10209) | All checks pass (Lean build OK); approved by contributor bocowgill; "formal-proof" label added | Waiting for a maintainer with write access. If nothing happens by about 28 Dec, post a short polite comment asking whether anything else is needed. Don't push new commits |
 | **Email to E. DeLaViña** (WOWII 402) | Sent 11 Dec; auto-reply said she would be back 14 Dec | Wait. If she replies, bring the reply to Claude |
-| **Email to P. W. Fowler** (Sheffield; fullerenes) | Sent 11 Dec, covering only 849, 855, 858 | When he replies, mention the newer results too (842, 848, 850, 859, 862, plus 770, 876, 886) and ask whether the 2001 Fowler–Rogers–Fajtlowicz–Hansen–Caporossi chapter already contains any of them |
+| **Email to P. W. Fowler** (Sheffield; fullerenes) | **Replied 14 Dec: "I am not aware of any other work on the three conjectures 858, 855, 849."** (He co-wrote the 2001 chapter, so this is strong evidence of novelty.) A reply was drafted: it thanks him, lists 842, 848, 850, 859, 862, and asks whether his reply may be mentioned in the note | After he agrees, add to the paper's novelty section: "P. W. Fowler (personal communication, December 2026) is not aware of earlier work on 849, 855 and 858." Don't cite him without his OK |
 | **Fullerene paper** | Draft ready (8 conjectures) | (a) After Fowler replies, update the novelty section. (b) Optionally add 770, 876, 886 (making 11 conjectures). (c) Add your email (TODO in the .tex). (d) Show it to a graph-theory professor at FMF for an arXiv endorsement or a journal suggestion (e.g. *Ars Mathematica Contemporanea*). Disclose the AI assistance |
 
 ---
