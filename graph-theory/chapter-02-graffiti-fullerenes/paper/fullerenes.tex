@@ -6,7 +6,7 @@
 \newtheorem{theorem}{Theorem}
 \newtheorem*{conj}{Conjecture}
 
-\title{Counterexamples to eight Graffiti conjectures on fullerenes and cubic graphs}
+\title{Counterexamples to eleven Graffiti conjectures on fullerenes and regular graphs}
 \author{Benjamin Senk}
 \address{Faculty of Mathematics and Physics, University of Ljubljana, Slovenia}
 % \email{...}   % TODO: add your e-mail address
@@ -15,7 +15,7 @@
 \begin{document}
 
 \begin{abstract}
-Siemion Fajtlowicz's \emph{Written on the Wall} records the conjectures of his program Graffiti. Its fullerene section contains about twenty conjectures, which Graffiti generated from a sample of roughly a hundred fullerenes. We test them against every fullerene with at most $102$ vertices ($1\,798\,256$ isomers) and every isolated-pentagon (IPR) fullerene with at most $140$ vertices ($578\,806$ isomers). Seven of them are false: Conjectures 842, 848, 849, 855, 858, 859 and 862. So is Conjecture~850 from the same section, which concerns cubic graphs of girth five. For each we give the smallest counterexample within the search range. Every counterexample is certified with exact arithmetic: the numbers of positive and negative eigenvalues come from Sylvester's law of inertia over $\mathbb{Q}$, and independence numbers come from two independent exact algorithms.
+Siemion Fajtlowicz's \emph{Written on the Wall} records the conjectures of his program Graffiti. Its fullerene section contains about twenty conjectures, which Graffiti generated from a sample of roughly a hundred fullerenes. We test them against every fullerene with at most $102$ vertices ($1\,798\,256$ isomers) and every isolated-pentagon (IPR) fullerene with at most $140$ vertices ($578\,806$ isomers). Seven of them are false: Conjectures 842, 848, 849, 855, 858, 859 and 862. So is Conjecture~850 from the same section, which concerns cubic graphs of girth five. Outside that section, Conjectures 770 (on cubic graphs), 876 and 886 (on regular triangle-free graphs) are false as well; for 876 this confirms Fajtlowicz's own guess. For each we give the smallest counterexample within the search range. Every counterexample is certified with exact arithmetic: the numbers of positive and negative eigenvalues come from Sylvester's law of inertia over $\mathbb{Q}$, and independence numbers come from two independent exact algorithms.
 \end{abstract}
 
 \maketitle
@@ -26,7 +26,7 @@ Graffiti, the conjecture-making program of S.~Fajtlowicz, has produced several h
 
 By December 2002 only Conjecture~841 had been settled: Fowler refuted it with a fullerene on $628$ vertices~\cite{fajtlowicz2002}. A footnote in~\cite{fajtlowicz2002} adds that one further chemistry conjecture had been refuted and three had been proved, without naming them. Fowler, Rogers, Fajtlowicz, Hansen and Caporossi~\cite{fowler2001} give counterexamples to some Graffiti conjectures on fullerenes. We have not been able to consult that chapter, and we found no source that refutes any of the conjectures treated here. Conjecture~843, the bound $\alpha\ge n/2-8$, is false as a consequence of the theorem of Faria, Klein and Stehl\'ik~\cite{fks}, and we do not consider it further.
 
-Exhaustive generation of fullerenes~\cite{buckygen} makes it possible to test these conjectures on all small fullerenes. Doing so, we find that eight of them are false.
+Exhaustive generation of fullerenes~\cite{buckygen} makes it possible to test these conjectures on all small fullerenes. Doing so, we find that eight of them are false. We also treat three conjectures on regular graphs from elsewhere in~\cite{wow}, which we refute by exhaustive generation of small regular graphs (Section~\ref{sec:regular}).
 
 \section{Notation}
 
@@ -107,7 +107,28 @@ We also note the following.
 \item Conjecture 844 as printed, $\alpha\ge|\{i:\lambda_i\ge -1\}|$, fails for almost every fullerene. We suspect a transcription error and do not count it either.
 \end{itemize}
 
-\section{Method and certification}\label{sec:method}
+\section{Three conjectures on regular graphs}\label{sec:regular}
+
+Two vertices at distance exactly $2$ form a \emph{red pair}. A set of vertices is \emph{red independent} if it contains no red pair, and the \emph{red independence number} $\alpha_r(G)$ is the size of a largest such set. For a vertex $v$ let $\omega(v)=w(v)-h_{\mathrm{odd}}(v)$.
+\begin{itemize}
+\item[770.] Let $m=\max_v e(v)$. If $G$ is cubic then $\alpha(G)\ge (1+m)/2$.
+\item[876.] If $G$ is $d$-regular, connected and triangle-free then $d\le\min_v\omega(v)$.
+\item[886.] If $G$ is regular and triangle-free then $\alpha_r(G)\ge\operatorname{rad}(G)$, or $G$ is bipartite and $\alpha_r(G)\ge\operatorname{rad}(G)/2$.
+\end{itemize}
+Fajtlowicz proved 876 for cubic graphs and remarked in~\cite{wow} that it should be false for $d=4$. The neighbouring Conjecture 769 ($\alpha\le m$) was refuted by Caporossi, Hansen and Pujol~\cite{wow}; 770 had no recorded status.
+
+\begin{theorem}
+Conjectures 770, 876 and 886 of~\cite{wow} are false.
+\begin{itemize}
+\item[770.] Exactly one of the $41\,301$ connected cubic graphs on $18$ vertices violates it: $\alpha=6<13/2$, with $m=12$. All connected cubic graphs on at most $16$ vertices satisfy it.
+\item[876.] The smallest counterexamples are $27$ four-regular triangle-free graphs on $15$ vertices. In one of them a vertex $v$ has $w(v)=9$ and $h_{\mathrm{odd}}(v)=6$, so $\omega(v)=3<4$.
+\item[886.] The smallest counterexamples are two non-bipartite $4$-regular triangle-free graphs on $13$ vertices with radius $3$ and $\alpha_r=2$. There are $34$ counterexamples on at most $16$ vertices within the search range below. Their red graphs are connected, so they also refute Graffiti's original form $\alpha_r\ge\operatorname{rad}/c$, where $c$ is the number of components of the red graph.
+\end{itemize}
+\end{theorem}
+
+The graphs were generated with \texttt{geng}~\cite{nauty}: all connected regular triangle-free graphs on at most $14$ vertices, the $4$-regular ones on $15$ vertices, the $5$-regular ones on $16$ vertices and the $6$-regular ones on at most $14$ vertices; and all connected cubic graphs on at most $18$ vertices. The independence number in 770 was confirmed by brute force over all $2^{18}$ vertex subsets. The counterexamples, in graph6 format, and the certification scripts are in~\cite{repo3}.
+
+\section{Method and certification for fullerenes}\label{sec:method}
 
 \emph{Generation.} Fullerenes were generated with \texttt{buckygen}~\cite{buckygen}. The generated counts agree with the known isomer counts: for example $1\,812$ isomers of $C_{60}$, $285\,914$ of $C_{100}$ and $341\,658$ of $C_{102}$; and $1$, $450$ and $121\,354$ IPR isomers of $C_{60}$, $C_{100}$ and $C_{140}$. Cubic graphs of girth at least five were generated with \texttt{geng} from nauty~\cite{nauty}. The counts for $n=10,\dots,22$ ($1,2,9,49,455,5\,783,90\,938$) agree with the known values.
 
@@ -125,13 +146,14 @@ The inertia routine and the independence search were also tested against numpy a
 \section*{Acknowledgements}
 The computer search and verification were carried out with the help of an AI assistant (Claude, Anthropic). All results were checked with independent code.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{10}
 \bibitem{buckygen} G.~Brinkmann, J.~Goedgebeur and B.~D.~McKay, Generation of fullerenes, \emph{J. Chem. Inf. Model.} \textbf{52} (2012), 2910--2918.
 \bibitem{fajtlowicz2002} S.~Fajtlowicz, On the representation and characterization of fullerene $C_{60}$, preprint, 2002 (Optimization Online 2003/02/603).
 \bibitem{wow} S.~Fajtlowicz, \emph{Written on the Wall}, list of conjectures of Graffiti, version of July 2004.
 \bibitem{fks} L.~Faria, S.~Klein and M.~Stehl\'ik, Odd cycle transversals and independent sets in fullerene graphs, \emph{SIAM J. Discrete Math.} \textbf{26} (2012), 1458--1469.
 \bibitem{fowler2001} P.~W.~Fowler, K.~M.~Rogers, S.~Fajtlowicz, P.~Hansen and G.~Caporossi, Facts and conjectures about fullerene graphs: leapfrog, cylinder and Ramanujan fullerenes, in: \emph{Algebraic Combinatorics and Applications}, Springer, 2001, 134--146.
 \bibitem{nauty} B.~D.~McKay and A.~Piperno, Practical graph isomorphism, II, \emph{J. Symbolic Comput.} \textbf{60} (2014), 94--112.
+\bibitem{repo3} B.~Senk, Three Graffiti conjectures on regular graphs, \url{https://github.com/benjaminsenk/conjectures/tree/main/graph-theory/chapter-03-regular-triangle-free}, 2026.
 \bibitem{repo} B.~Senk, Computational verification and counterexamples, \url{https://github.com/benjaminsenk/conjectures/tree/main/graph-theory/chapter-02-graffiti-fullerenes}, 2026.
 \end{thebibliography}
 

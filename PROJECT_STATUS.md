@@ -41,7 +41,7 @@ There are also two small errata (A390795: a(78) = 1; A232174: a(66) = 1) and man
 | WoW 876 (regular triangle-free) | 15 vertices (Fajtlowicz suspected it false for d = 4) | 〃 |
 | WoW 886 (regular triangle-free) | 13 vertices | 〃 |
 
-"WoW" means Fajtlowicz's *Written on the Wall* (July 2004 version) and "WOWII" means DeLaViña's *Written on the Wall II*. A draft paper on the fullerene results (8 conjectures) is in `graph-theory/chapter-02-graffiti-fullerenes/paper/` (LaTeX + PDF).
+"WoW" means Fajtlowicz's *Written on the Wall* (July 2004 version) and "WOWII" means DeLaViña's *Written on the Wall II*. A draft paper on the fullerene and regular-graph results (11 conjectures: 842, 848, 849, 850, 855, 858, 859, 862, 770, 876, 886) is in `graph-theory/chapter-02-graffiti-fullerenes/paper/` (LaTeX + PDF).
 
 ---
 
@@ -53,8 +53,8 @@ There are also two small errata (A390795: a(78) = 1; A232174: a(66) = 1) and man
 | **OEIS: the other 6 disproofs + 3 optional corrections** | Texts ready in `OEIS_submissions.md` (sent in the chat) | Submit one at a time as the draft limit allows. Order: A302984, A262985, A263020, A263107, A263100, A231555, then A390795, A232174, A157237 |
 | **Formal Conjectures PR #10214** (WOWII 402 refuted; issue #10209) | All checks pass (Lean build OK); approved by contributor bocowgill; "formal-proof" label added | Waiting for a maintainer with write access. If nothing happens by about 28 Dec, post a short polite comment asking whether anything else is needed. Don't push new commits |
 | **Email to E. DeLaViña** (WOWII 402) | Sent 11 Dec; auto-reply said she would be back 14 Dec | Wait. If she replies, bring the reply to Claude |
-| **Email to P. W. Fowler** (Sheffield; fullerenes) | **Replied 14 Dec: "I am not aware of any other work on the three conjectures 858, 855, 849."** (He co-wrote the 2001 chapter, so this is strong evidence of novelty.) A reply was drafted: it thanks him, lists 842, 848, 850, 859, 862, and asks whether his reply may be mentioned in the note | After he agrees, add to the paper's novelty section: "P. W. Fowler (personal communication, December 2026) is not aware of earlier work on 849, 855 and 858." Don't cite him without his OK |
-| **Fullerene paper** | Draft ready (8 conjectures) | (a) After Fowler replies, update the novelty section. (b) Optionally add 770, 876, 886 (making 11 conjectures). (c) Add your email (TODO in the .tex). (d) Show it to a graph-theory professor at FMF for an arXiv endorsement or a journal suggestion (e.g. *Ars Mathematica Contemporanea*). Disclose the AI assistance |
+| **Email to P. W. Fowler** (Sheffield; fullerenes) | **Replied 14 Dec: "I am not aware of any other work on the three conjectures 858, 855, 849."** (Strong evidence of novelty; he co-wrote the 2001 chapter.) Benjamin sent a short thank-you; thread closed | He is not cited in the paper (no permission asked). Don't email him again unless there is a real reason |
+| **Paper** | Draft ready, 11 conjectures (770, 876, 886 added 14 Dec), 4 pages | (a) Add your email (TODO in the .tex). (b) Show it to a graph-theory professor at FMF for feedback and an arXiv endorsement (math.CO), and ask about a journal (e.g. *Ars Mathematica Contemporanea*). Disclose the AI assistance |
 
 ---
 
