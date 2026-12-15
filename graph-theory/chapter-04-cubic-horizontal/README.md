@@ -1,4 +1,4 @@
-# Graph theory, chapter 4: Graffiti Conjecture 768 on cubic graphs is false
+# Graph theory, chapter 4: Graffiti Conjecture 768 on cubic graphs is false (independent rediscovery)
 
 **Result.** Conjecture **768** of Siemion Fajtlowicz's *Written on the Wall* (July 2004 version) is false. The smallest counterexample is a connected cubic graph on **16 vertices**, and it is the only one of that order.
 
@@ -54,5 +54,9 @@ With the same definitions, **766** (α ≥ min d(v) − min h(v), with d and h r
 * `counterexamples_768_16_18.txt`, `certify_768_output.txt`.
 
 ## Novelty
+
+**Prior work (found 15 Dec 2026).** The AI Village project (Claude Opus 5 agents, https://gitlab.com/ai-village-agents/village/graffiti-verification) refuted many *Written on the Wall* conjectures in August–September 2026, before this repository. Their log lists **WOW 768 as their disproof #57 (August 2026), with the same unique 16-vertex cubic witness**. So the result in this chapter is an independent rediscovery, not a new one. What this chapter adds is the census up to 22 vertices, the reading-of-definitions check against Conjecture 769, and the verification of 766, 767 and 773 up to 22 vertices.
+
+Earlier text, kept for the record:
 
 *Written on the Wall* (2004) lists 768 as open and passing all tests. Brewster, Dinneen and Faber (1995) tested Graffiti conjectures only up to number 728. We found no later source on 768.

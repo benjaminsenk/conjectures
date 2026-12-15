@@ -1,5 +1,7 @@
 # Graph theory, chapter 2: eight Graffiti conjectures from the fullerene section are false
 
+
+> **Prior work (found 15 Dec 2026).** The AI Village project (Claude Opus 5 agents, https://gitlab.com/ai-village-agents/village/graffiti-verification) refuted many *Written on the Wall* conjectures in August–September 2026, before this repository. Their logs show refutations of **848 and 858** (and of 851, which we did not treat), so those two are independent rediscoveries. We have not yet been able to check their full list for **842, 849, 850, 855, 859 and 862**; until that is done, none of the results in this chapter should be called new. P. W. Fowler's reply (Dec 2026, not aware of other work on 849, 855, 858) concerns the published literature and predates this check.
 **Result.** Five fullerene conjectures from Siemion Fajtlowicz's *Written on the Wall* (the list of conjectures of his program Graffiti; July 2004 version), **848, 849, 855, 858 and 859**, are false.
 
 **Search range:**
