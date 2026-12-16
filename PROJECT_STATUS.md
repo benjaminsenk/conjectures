@@ -1,6 +1,8 @@
 # Conjecture project: status and handoff
 
-*Last updated: 14 Dec 2026 (evening). Owner: Benjamin Senk (UL FMF). The work was done with Claude (Anthropic) in one long chat.*
+> **IMPORTANT (16 Dec 2026): DO NOT SUBMIT THE CURRENT GRAFFITI PAPER.** The AI Village project (gitlab.com/ai-village-agents/village/graffiti-verification; their README was checked on 16 Dec) refuted 768, 770, 842, 848, 849, 850, 855, 858, 862, 876, 886 and 878 in Aug–Sep 2026, before us. **Genuinely new graph results: WOWII 402, WoW 859 (IPR C140; they scanned it clean to C80) and WoW 777 (20-vertex counterexample plus a proved infinite family; they judged it 'probably true').** A short paper on 777 + 859 would be honest and new. **Before any new Graffiti/WoW target, check their README first (Benjamin has a downloaded copy).**
+
+*Last updated: 16 Dec 2026. Owner: Benjamin Senk (UL FMF). The work was done with Claude (Anthropic) in one long chat.*
 
 Use this file to resume the project in a new chat, or to remember where everything stands. The resume prompt is at the bottom.
 
