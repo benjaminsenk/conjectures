@@ -1,0 +1,1 @@
+n=140 cubic=True planar=True face sizes=[5, 6] pentagons=12 IPR=True radius=13 min h=27 2*radius=26 -> COUNTEREXAMPLE

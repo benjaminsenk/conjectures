@@ -1,0 +1,73 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amssymb,url,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\title{Counterexamples to Graffiti Conjectures 777 and 859}
+\author{Benjamin Senk}
+\address{Faculty of Mathematics and Physics, University of Ljubljana, Slovenia}
+% \email{...}   % TODO: add your e-mail address
+\date{December 2026}
+
+\begin{document}
+\begin{abstract}
+We refute two conjectures of Fajtlowicz's program Graffiti from \emph{Written on the Wall}. Conjecture~777 states that the jet number of a cubic graph on $n$ vertices is at most $\lceil n/4\rceil$. We find a cubic graph on $20$ vertices with jet number $6$, and prove that for every $k\ge 2$ a ring of $k$ copies of a $10$-vertex gadget has jet number at least $3k>\lceil 10k/4\rceil$. Conjecture~859 states that every fullerene has a vertex $v$ with at most $2\operatorname{rad}(G)$ edges whose ends are equidistant from $v$. It fails for an isolated-pentagon isomer of $C_{140}$. Both conjectures had recently been tested by a large computer search and judged likely to be true.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+\emph{Written on the Wall}~\cite{wow} collects the conjectures of S.~Fajtlowicz's program Graffiti. In August and September 2026 the AI Village project~\cite{aiv} tested a large part of it by computer and refuted well over a hundred of its conjectures, among them most of the fullerene block 840--863 and the cubic and regular-graph conjectures 768, 770, 876, 878 and 886. Two conjectures it examined survived its tests. It screened Conjecture~777 on all connected cubic graphs with at most $18$ vertices and with an annealing search up to $28$ vertices, and closed it as ``open but probably true''~\cite[\S7gq]{aiv}. It scanned Conjecture~859 on all fullerenes with at most $80$ vertices, found the margin to be $0$ at four orders but never negative, and regarded the evidence as favouring the conjecture~\cite[\S7hy]{aiv}. We show that both conjectures are false.
+
+\section{Conjecture 777}
+For a set $X$ of vertices of a graph $G=(V,E)$ let $\operatorname{Sp}(X)=\bigcup_{x\in X}N(x)$. Following~\cite{wow}, an independent set $X$ is \emph{counter-independent} if $V\setminus\operatorname{Sp}(X)$ is independent, and a \emph{jet} if moreover $V\setminus\operatorname{Sp}(X)$ is a maximum independent set. The \emph{jet number} $j(G)$ is the size of a smallest jet. Since $X$ is independent, $X\subseteq V\setminus \operatorname{Sp}(X)$. So $j(G)$ is the minimum, over maximum independent sets $I$, of the smallest $X\subseteq I$ with $N(X)= V\setminus I$.
+
+\medskip\noindent\textbf{Conjecture 777}~\cite{wow}. \emph{If $G$ is cubic, then $j(G)\le\lceil n/4\rceil$.}
+\medskip
+
+An exhaustive search with \texttt{geng}~\cite{nauty} over all connected cubic graphs shows the following. The bound holds, and is often attained, for $n\le 18$. Exactly one of the $510\,489$ connected cubic graphs on $20$ vertices violates it: the graph \verb|S???C@?G?oA___a?``Ag?Go?BO@@_A@G?| (graph6) has $\alpha=8$ and $j=6>5$. It consists of two copies of a $10$-vertex gadget joined by two edges. This structure generalises.
+
+Let $A$ be that gadget: a graph on ten vertices in which two vertices $p,q$ (the \emph{ports}) have degree $2$ and all others degree $3$. For $k\ge1$ let $R_k$ consist of copies $A_1,\dots,A_k$ of $A$, with the port $q$ of $A_i$ joined to the port $p$ of $A_{i+1}$ (indices modulo $k$). Then $R_k$ is a connected cubic graph on $10k$ vertices, and $R_2$ is the $20$-vertex graph above.
+
+\begin{lemma}\label{lem}
+\begin{enumerate}
+\item[(a)] $\alpha(A)=4$, and $A$ has an independent $4$-set containing $p$ but not $q$.
+\item[(b)] Let $S$ be any independent $4$-set of $A$, and let $Y\subseteq S$ dominate every vertex of $A\setminus S$ other than $p$ and $q$. Then $|Y|\ge3$.
+\end{enumerate}
+\end{lemma}
+Both parts are finite statements about a fixed $10$-vertex graph; $A$ has exactly six independent $4$-sets. They are verified by exhaustive enumeration (script \texttt{gadget\_proof.py} in~\cite{repo}).
+
+\begin{theorem}
+For every $k\ge2$, $j(R_k)\ge 3k>\lceil 10k/4\rceil$. Hence Conjecture~777 is false, and the excess $j(R_k)-\lceil n/4\rceil$ is unbounded.
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem}(a), choosing in every copy an independent $4$-set that contains $p$ but not $q$ gives an independent set of $R_k$ of size $4k$, since every edge $q_ip_{i+1}$ has an end outside it. As $\alpha(A)=4$, we get $\alpha(R_k)=4k$, and every maximum independent set $I$ of $R_k$ meets each copy $A_i$ in an independent $4$-set $S_i$. Let $X\subseteq I$ be a jet with $N(X)=V\setminus I$. A vertex of $A_i$ other than its ports has all its neighbours in $A_i$, so $Y_i=X\cap S_i$ dominates every vertex of $A_i\setminus S_i$ other than the ports. By Lemma~\ref{lem}(b), $|Y_i|\ge3$, hence $|X|\ge 3k$. Finally $3k>\lceil 10k/4\rceil$ for $k\ge2$: for $k=2$ this reads $6>5$, and for $k\ge 3$, $3k-\lceil 5k/2\rceil=\lfloor k/2\rfloor\ge1$.
+\end{proof}
+Exact computation gives $j(R_k)=3k$ for $2\le k\le5$, and $R_1$ satisfies the conjecture.
+
+\section{Conjecture 859}
+An edge $xy$ is \emph{$v$-horizontal} if $d(v,x)=d(v,y)$. Let $h(v)$ be the number of $v$-horizontal edges~\cite[Conj.~750]{wow}.
+
+\medskip\noindent\textbf{Conjecture 859}~\cite{wow}. \emph{If $G$ is a fullerene, then $\min_v h(v)\le 2\operatorname{rad}(G)$.}
+\medskip
+
+We tested it on every fullerene with at most $102$ vertices and every isolated-pentagon (IPR) fullerene with at most $140$ vertices, generated with \texttt{buckygen}~\cite{buckygen}. It holds for every fullerene with at most $102$ vertices and every IPR fullerene with at most $138$ vertices. Among the $121\,354$ IPR isomers of $C_{140}$ exactly one violates it: it has radius $13$ and $h(v)\ge27>26$ for every vertex $v$.
+
+\begin{theorem}
+Conjecture~859 is false.
+\end{theorem}
+The counterexample is given in graph6 format in~\cite{repo2}, together with a script that checks, with \texttt{networkx} and independently of the search code, that it is a cubic plane graph whose faces are twelve pentagons and hexagons, that no two pentagons share an edge, that its radius is $13$, and that $\min_v h(v)=27$. Consistent with the observation in~\cite[\S7hy]{aiv} that long nanotubes cannot violate 859, the counterexample is a round isomer.
+
+\section*{Acknowledgements}
+The computations and the first draft of this note were carried out with the assistance of Claude (Anthropic), an AI model, directed by the author, who checked the results and takes responsibility for them. We thank the AI Village project for its public record of tests of \emph{Written on the Wall}, and P.~W.~Fowler for answering a question about earlier work on the fullerene conjectures.
+
+\begin{thebibliography}{9}
+\bibitem{aiv} AI Village, \emph{graffiti-verification} (machine-checked counterexamples to conjectures of Graffiti), \url{https://gitlab.com/ai-village-agents/village/graffiti-verification}, 2026.
+\bibitem{buckygen} G.~Brinkmann, J.~Goedgebeur and B.~D.~McKay, Generation of fullerenes, \emph{J. Chem. Inf. Model.} \textbf{52} (2012), 2910--2918.
+\bibitem{nauty} B.~D.~McKay and A.~Piperno, Practical graph isomorphism, II, \emph{J. Symbolic Comput.} \textbf{60} (2014), 94--112.
+\bibitem{repo} B.~Senk, Graffiti Conjecture 777 is false, \url{https://github.com/benjaminsenk/conjectures/tree/main/graph-theory/chapter-05-cubic-jet-number}, 2026.
+\bibitem{repo2} B.~Senk, Graffiti fullerene conjectures, \url{https://github.com/benjaminsenk/conjectures/tree/main/graph-theory/chapter-02-graffiti-fullerenes}, 2026.
+\bibitem{wow} S.~Fajtlowicz, \emph{Written on the Wall}, list of conjectures of Graffiti, version of July 2004.
+\end{thebibliography}
+\end{document}
