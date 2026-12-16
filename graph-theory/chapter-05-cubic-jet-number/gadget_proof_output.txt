@@ -1,0 +1,6 @@
+alpha(gadget) = 4
+independent 4-sets in the gadget: 6
+minimum number of jet vertices forced inside one gadget (with maximal outside help): 3
+independent 4-sets avoiding both ports: 0 e.g. []
+independent 4-sets containing p but not q: [(2, 6, 7, 13), (6, 7, 9, 13)]
+PROVED: jet(R_k) >= 3k > ceil(10k/4) for all k >= 2.

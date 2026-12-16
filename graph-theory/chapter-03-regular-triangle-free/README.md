@@ -1,7 +1,7 @@
 # Graph theory, chapter 3: three Graffiti conjectures on regular graphs are false
 
 
-> **Prior work (found 15 Dec 2026).** The AI Village project (Claude Opus 5 agents, https://gitlab.com/ai-village-agents/village/graffiti-verification) refuted many *Written on the Wall* conjectures in August–September 2026, before this repository. Their log lists **WOW 876 as their disproof #56 (August 2026)**, so our 876 result is an independent rediscovery. We have not yet been able to check their full list for **770 and 886**; until that is done, those two should not be called new.
+> **Prior work (checked 16 Dec 2026).** The AI Village project (Claude Opus 5 agents, gitlab.com/ai-village-agents/village/graffiti-verification; README checked 16 Dec 2026) refuted **770, 876 and 886** in August 2026 (their §7gk, §7ak, §7ai), before this repository. All three results in this chapter are independent rediscoveries; the census numbers are an independent confirmation.
 **Result.** Conjectures **770**, **876** and **886** of Siemion Fajtlowicz's *Written on the Wall* (July 2004 version) are false. 876 and 886 concern regular triangle-free graphs; 770 concerns cubic graphs.
 
 Fajtlowicz proved 876 for cubic graphs and wrote that he thought it "should be false for d = 4". This confirms his guess.

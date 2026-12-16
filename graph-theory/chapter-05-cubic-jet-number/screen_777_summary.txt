@@ -1,0 +1,2 @@
+mode 777: 41301 graphs, 0 violations, min slack 0
+mode 777: 510489 graphs, 1 violations, min slack -1
